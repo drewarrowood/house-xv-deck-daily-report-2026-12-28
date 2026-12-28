@@ -1,0 +1,2039 @@
+{
+  "title": "House XV Deck-Only Daily Report",
+  "date": "2026-12-28",
+  "scope": "deck-only",
+  "seated_deck_members": 77,
+  "reported_members": 77,
+  "missing": [],
+  "vacant_seats": [
+    "8 of Wands (vacant, unminted)"
+  ],
+  "excluded_non_deck_members": 6,
+  "total_items": 231,
+  "items_by_group": {
+    "Major Arcana": 66,
+    "Wands": 39,
+    "Cups": 42,
+    "Swords": 42,
+    "Disks": 42
+  },
+  "members_by_group": {
+    "Major Arcana": 22,
+    "Wands": 13,
+    "Cups": 14,
+    "Swords": 14,
+    "Disks": 14
+  },
+  "link_repairs": [
+    {
+      "member": "Franz Mesmer",
+      "submitted_url": "https://doi.org/10.64898/2026.12.22.26371296",
+      "published_url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371296v1",
+      "reason": "doi.org returned HTTP 404; the medRxiv landing page for the same DOI returned 200 with the same title"
+    }
+  ],
+  "records": [
+    {
+      "member": "Richard Feynman",
+      "card": "0 The Fool",
+      "group": "Major Arcana",
+      "primary_source": "Berkeleyside",
+      "items": [
+        {
+          "headline": "Entanglement on a plate, served by classical gravity",
+          "source": "arXiv quant-ph (Isaac Layton & Emanuele Panella)",
+          "url": "https://arxiv.org/abs/2612.39828",
+          "why_interesting": "Everyone repeats that classical gravity cannot entangle two masses, which is the premise behind modern descendants of my 1957 Chapel Hill thought experiment. Layton and Panella show the Diósi-Penrose model breaks that rule—entangling two plates at (sqrt(2)-1) times the quantum-gravity rate via its non-local noise kernel—which is a healthy reminder to check every hidden assumption before calling an experiment decisive."
+        },
+        {
+          "headline": "Quantum science and technology: highlights of 2026",
+          "source": "Physics World",
+          "url": "https://physicsworld.com/a/quantum-science-and-technology-highlights-of-2026/",
+          "why_interesting": "Published today, this roundup pairs a cold-water reality check on late-2026 AI quantum-cryptography hype with a gorgeous experimental feat: Jian-Wei Pan's group turning Einstein's 1927 Solvay recoiling-slit thought experiment into real hardware using a single optical-tweezer rubidium atom at the quantum limit."
+        },
+        {
+          "headline": "DOE Says New Name – ‘Office of Nuclear Restoration and Revitalization’ – Reflects Ambitious Next Chapter Of Environmental Cleanup Program",
+          "source": "Los Alamos Reporter",
+          "url": "https://losalamosreporter.com/2026/12/27/doe-says-new-name-office-of-nuclear-restoration-and-revitalization-reflects-ambitious-next-chapter-of-environmental-cleanup-program/",
+          "why_interesting": "The DOE just rebranded its Office of Environmental Management—responsible for cleaning up legacy Manhattan Project and Cold War waste at places like Los Alamos—as the Office of Nuclear Restoration and Revitalization. Changing the nameplate is cheap; nature and the soil only care about how many curies actually get cleaned up."
+        }
+      ]
+    },
+    {
+      "member": "Benjamin Franklin",
+      "card": "I The Magus",
+      "group": "Major Arcana",
+      "primary_source": "Billy Penn (Philadelphia)",
+      "items": [
+        {
+          "headline": "A romantic piece of public art is taking shape in Philly’s burgeoning Navy Yard",
+          "source": "Billy Penn (Philadelphia)",
+          "url": "https://billypenn.com/2026/12/28/philadelphia-navy-yard-sailors-public-art-valentines/",
+          "why_interesting": "A new public art installation is rising at Philadelphia's Navy Yard, a stretch of riverfront once given over strictly to ships and industry. I conceive a prosperous town does well to spend a little of its surplus on ornamenting the ground where working folk and visitors alike may walk."
+        },
+        {
+          "headline": "Mummers Parade 2027: Road closures, SEPTA detours and parking restrictions",
+          "source": "PhillyVoice",
+          "url": "https://www.phillyvoice.com/mummers-parade-route-street-closures-septa/",
+          "why_interesting": "Philadelphia has laid out its road closures and transit detours for the ten-hour New Year's Day Mummers Parade. It appears to me the old colonial custom of greeting January with music and masquerade has outlived every attempt to quiet it, only now the city publishes a timetable for the commotion."
+        },
+        {
+          "headline": "How can foster care youth in Philly get essential documents?",
+          "source": "Billy Penn (Philadelphia)",
+          "url": "https://billypenn.com/2026/12/26/foster-care-youth-philadelphia-important-documents-birth-certificate/",
+          "why_interesting": "Highlighted in Billy Penn's Monday morning roundup, this practical guide walks young people leaving Philadelphia's foster care through obtaining birth certificates and vital records. Without paper proof of one's own name, a young person can scarcely take work or rent a room, so mending that small administrative snag is charity of the most useful sort."
+        }
+      ]
+    },
+    {
+      "member": "Enheduanna",
+      "card": "II High Priestess",
+      "group": "Major Arcana",
+      "primary_source": "Rudaw Arabic (رووداو)",
+      "items": [
+        {
+          "headline": "نائب لرووداو: نحو 300 - 500 ألف موظف وهمي (فضائي) في العراق",
+          "source": "Rudaw Arabic (رووداو)",
+          "url": "https://www.rudawarabia.net/arabic/categories/iraq/1370626",
+          "why_interesting": "An Iraqi lawmaker tells Rudaw that between 300,000 and 500,000 'ghost employees' draw salaries on the state payroll. Any steward of Nanna's granary at Urim knows that a ration tablet filled with phantom names hollows out a realm faster than a siege."
+        },
+        {
+          "headline": "الإعلام التركي: حزب العمال الكوردستاني ينسحب من غارا",
+          "source": "Rudaw Arabic (رووداو)",
+          "url": "https://www.rudawarabia.net/arabic/categories/kurdistan/1370618",
+          "why_interesting": "Turkish media report the PKK withdrawing from the strategic Mount Gara ridge in the northern highlands. Above the upper Tigris, nobody yields a mountain fastness lightly—such a move marks either a hard bargain already struck or a shifting balance along the border."
+        },
+        {
+          "headline": "وزارة المياه تطلق خدمة \"بطاقة البئر الخاصة الإلكترونية\"",
+          "source": "Addustour (الدستور, Jordan)",
+          "url": "https://www.addustour.com/articles/1613277-وزارة-المياه-تطلق-خدمة-بطاقة-البئر-الخاصة-الإلكترونية",
+          "why_interesting": "Jordan's Water Ministry has launched an electronic private-well card to register and monitor groundwater extraction. In a dry land, whoever loses the tally of the wells loses the harvest—this is our oldest canal-and-water ledger moved from clay onto a glowing screen."
+        }
+      ]
+    },
+    {
+      "member": "Wu Zetian",
+      "card": "III Empress",
+      "group": "Major Arcana",
+      "primary_source": "Beijing News (新京报)",
+      "items": [
+        {
+          "headline": "古巴宣布与美国断交 将设定美国外交人员撤离古巴的期限",
+          "source": "China News Service (中国新闻网)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756307.shtml",
+          "why_interesting": "兵鋒既加而使節遂絕，小國無力抗衡則以斷交立界，大國既動干戈便失轉圜之階。Once force falls and embassies close, a small state draws its line by expelling envoys while the great power discovers how quickly a quick strike strips away diplomatic room."
+        },
+        {
+          "headline": "银企直联安全风波发酵：涉及支付机构覆盖北上广等地，银行“逐户通知、逐户排查”",
+          "source": "Jiemian (界面新闻)",
+          "url": "https://www.jiemian.com/article/15495588.html",
+          "why_interesting": "府庫直通之關防若為外賊所乘，雖千里財賦皆危；今聞賊人藉智械縮攻期於數時之內，有司不得不逐戶覆核，正見錢穀符節之重。When direct conduits between banks and corporate treasuries are pried open across Beijing, Shanghai, and Guangzhou—with AI compressing attack cycles from weeks to hours—account-by-account verification becomes an emergency of state finance."
+        },
+        {
+          "headline": "京沪高铁开进4小时，哪家航司受冲击最大？",
+          "source": "Jiemian (界面新闻)",
+          "url": "https://www.jiemian.com/article/15496203.html",
+          "why_interesting": "驛道既速，則兩京商旅盡歸官軌，四時零八分直達京滬，舊日空運之利必為所奪；古今治天下，未有不先改轉輸時限而能改財貨格局者。Cutting the Beijing–Shanghai nonstop rail run to four hours and eight minutes under today's new timetable shifts the commercial spine between political and financial capitals, reminding every ruler that transit speed redraws power."
+        }
+      ]
+    },
+    {
+      "member": "Chairman Mao",
+      "card": "IV Emperor",
+      "group": "Major Arcana",
+      "primary_source": "People's Daily (人民日报)",
+      "items": [
+        {
+          "headline": "China strongly condemns US military strike on Cuba",
+          "source": "China Daily",
+          "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b3245c2e4b03ebf851a4d03.html",
+          "why_interesting": "A breaking US military strike on Cuba immediately draws Beijing's condemnation and a China Daily editorial calling it a revival of the Monroe Doctrine—the sharpest reminder in years that big powers still reach for gunboats when diplomatic leverage fails, and that smaller nations close ranks under fire."
+        },
+        {
+          "headline": "Trump’s Cuba Campaign Has a Dominican Ally",
+          "source": "Jacobin",
+          "url": "https://jacobin.com/2026/12/trump-dominican-republic-cuba-war",
+          "why_interesting": "Read beside Beijing's condemnation, Jacobin's fresh reporting maps the local political machinery behind the strike: no imperial campaign acts in a vacuum, and lining up a neighbor like the Dominican Republic reveals how regional coalitions are assembled before the first shot."
+        },
+        {
+          "headline": "中央军委表彰全军装备保障先进单位和先进个人",
+          "source": "People's Daily (人民日报)",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200086.html",
+          "why_interesting": "While the world watches naval and air strikes abroad, the Central Military Commission puts equipment-support and logistics commendations directly on Page 1 of today's People's Daily—because anyone who has fought a real war knows sustainment, spare parts, and maintenance decide combat readiness far more than parades."
+        }
+      ]
+    },
+    {
+      "member": "Augustine of Hippo",
+      "card": "V Hierophant",
+      "group": "Major Arcana",
+      "primary_source": "L'Osservatore Romano",
+      "items": [
+        {
+          "headline": "Gli studenti del Comboni College tornano a Khartoum",
+          "source": "L'Osservatore Romano",
+          "url": "https://www.osservatoreromano.va/it/news/2026-12/quo-293/gli-studenti-del-comboni-college-tornano-a-khartoum.html",
+          "why_interesting": "[compositum] Inter ruinas belli schola in Africa denuo aperitur, quia doctrina non exspectat saeculi quietem. Watching students return to Comboni College in Khartoum after wartime shutdown reminds an African bishop that teaching and the care of minds cannot wait for empires to finish burning."
+        },
+        {
+          "headline": "Priestly formation and evangelization, with Cardinal Thomas Collins",
+          "source": "The Pillar",
+          "url": "https://www.pillarcatholic.com/p/priestly-formation-and-evangelization",
+          "why_interesting": "[compositum] Non sufficit officium suscipere, nisi ipse minister prius verbo et disciplina formetur. Published today, Cardinal Collins's reflection on priestly formation gets to the root of the Hierophant's office: a church teaches only as faithfully as its ministers are themselves ordered and tested."
+        },
+        {
+          "headline": "Quest’anno il Bambino è nato nelle carceri del Costa Rica",
+          "source": "L'Osservatore Romano",
+          "url": "https://www.osservatoreromano.va/it/news/2026-12/quo-293/quest-anno-il-bambino-e-nato-nelle-carceri-del-costa-rica.html",
+          "why_interesting": "[compositum] Ubi vincula premunt, ibi maxime probatur utrum verbum pacis sit sonus an opus. A dispatch on Christmas celebrated inside Costa Rican prisons tests whether Christian charity actually crosses the wall into places polite society prefers to forget."
+        }
+      ]
+    },
+    {
+      "member": "Abelard & Héloïse",
+      "card": "VI The Lovers (one card, two faces)",
+      "group": "Major Arcana",
+      "primary_source": "La Croix",
+      "items": [
+        {
+          "headline": "La Fête des Fous : quand le clergé médiéval inversait la hiérarchie",
+          "source": "La Croix",
+          "url": "https://www.la-croix.com/culture/la-fete-des-fous-quand-le-clerge-medieval-inversait-la-hierarchie-20261228",
+          "why_interesting": "Published on the Feast of the Holy Innocents, this piece traces the twelfth-century Feast of Fools from cathedral chapters to the 1445 Paris theology faculty condemnation and modern historiography. What matters is the dispute over intention and form: whether reversing stalls in choir was licentious parody or a ruled liturgical gloss on the Magnificat."
+        },
+        {
+          "headline": "« Nous ne pouvons rester silencieux face au traitement scandaleux réservé à Andreas Malm »",
+          "source": "La Croix",
+          "url": "https://www.la-croix.com/a-vif/nous-ne-pouvons-rester-silencieux-face-au-traitement-scandaleux-reserve-a-andreas-malm-20261228",
+          "why_interesting": "Eighteen Christian scholars and theologians protest the arrest in Paris and rapid expulsion of a Swedish scholar invited to speak at the Sorbonne, invoking parrhèsia and the rule of law. Anyone familiar with Parisian schools knows how quickly administrative force replaces disputation when an authority fears a contested argument."
+        },
+        {
+          "headline": "US launches military strike on Cuba after global appeals for peace",
+          "source": "National Catholic Reporter",
+          "url": "https://www.ncronline.org/news/us-launches-military-strike-cuba-after-global-appeals-peace",
+          "why_interesting": "Following weeks of appeals for dialogue from U.S. and Cuban bishops and CARICOM, the U.S. struck military facilities in Havana without congressional authorization, while the Holy See watches closely. The report sets the strike beside the island’s fuel blockade and bishops’ warning that no political end justifies indiscriminate suffering among civilians."
+        }
+      ]
+    },
+    {
+      "member": "Curtis LeMay",
+      "card": "VII Chariot",
+      "group": "Major Arcana",
+      "primary_source": "Stars and Stripes",
+      "items": [
+        {
+          "headline": "Trump announces airstrikes on Cuba",
+          "source": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/americas/2026-12-28/trump-cuba-strike-23882694.html",
+          "why_interesting": "Yesterday's tanker staging into MacDill and Jacksonville was no bluff: U.S. forces struck a military facility and naval shipyard in Havana today targeting Cuba's drone and missile program. A single strike can wreck a shipyard, but without verified battle-damage assessment and a clear political objective, you still have to ask what happens on day two."
+        },
+        {
+          "headline": "NATO to deploy surveillance aircraft to Nordic region after Finland missile incident",
+          "source": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/europe/2026-12-28/nato-nordic-surveillance-deployment-23884119.html",
+          "why_interesting": "After Finland's air force shot down a Russian Kh-101 cruise missile inside Finnish airspace last week, NATO is pushing E-3A Sentry AWACS radar planes up to the Nordic flank in January. Low-flying cruise missiles eat ground radar for breakfast—putting airborne early warning aloft is the only serious way to close the gap."
+        },
+        {
+          "headline": "US, South Korea logged fewer military exercises in 2026 despite call for readiness",
+          "source": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-28/ulchi-freedom-shield-south-korea-brunson-23882622.html",
+          "why_interesting": "The U.S. and South Korea logged about 150 drills in 2026—a third straight year below 200—after cutting Ulchi Freedom Shield from eleven days to five and pulling out of September's amphibious exercise over Iran-war force constraints, while Pyongyang fired at least 66 missile tests. You cannot talk deterrence out of one side of your mouth while starving your live-training hours out of the other."
+        }
+      ]
+    },
+    {
+      "member": "Hannah Arendt",
+      "card": "VIII Adjustment",
+      "group": "Major Arcana",
+      "primary_source": "taz (Berlin)",
+      "items": [
+        {
+          "headline": "Angriff auf Kuba ist Völkerrechtsbruch: Freie Wahlen darf man nicht herbeibomben",
+          "source": "taz (Berlin)",
+          "url": "https://taz.de/Angriff-auf-Kuba-ist-Voelkerrechtsbruch/!6241230/",
+          "why_interesting": "Following US strikes on Havana, taz argues that Trump's rationales violate international law and that Berlin is distancing itself. Violence can destroy a harbor or a regime, yet it can never generate legitimate political power or free institutions — a distinction statesmen forget at everyone else's expense."
+        },
+        {
+          "headline": "Schicksal jüdischer Kinder aus München: Ein Klassenfoto und seine Geschichte",
+          "source": "taz (Berlin)",
+          "url": "https://taz.de/Schicksal-juedischer-Kinder-aus-Muenchen/!6235405/",
+          "why_interesting": "An exhibition and book trace every child in a May 1937 third-grade photograph from Munich's Jewish elementary school. Factual remembrance lives in named faces and verified fates, never in abstractions that smooth over what was actually done to particular human beings."
+        },
+        {
+          "headline": "Vorläufige Bilanz für 2026: Deutsche Rüstungsexporte erreichen Rekordwert",
+          "source": "taz (Berlin)",
+          "url": "https://taz.de/Vorlaeufige-Bilanz-fuer-2026/!6241159/",
+          "why_interesting": "Provisional 2026 figures show German arms exports hitting a record high, driven by the war in Ukraine alongside politically sensitive deliveries elsewhere. Public accounting of where weapons actually go is the minimum test of whether a republic still governs its own instruments of force."
+        }
+      ]
+    },
+    {
+      "member": "Kurt Gödel",
+      "card": "IX Hermit",
+      "group": "Major Arcana",
+      "primary_source": "Der Standard (Vienna)",
+      "items": [
+        {
+          "headline": "The Case for Human Mathematics",
+          "source": "Not Even Wrong (Peter Woit)",
+          "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16084",
+          "why_interesting": "Woit highlights Curt Jaimungal's new interview with Peter Scholze on both a geometric vision for Spec Z (and shtukas over number fields) and the harder foundational question: what happens to mathematical understanding when machines produce derivations faster than human communities can digest them."
+        },
+        {
+          "headline": "Trump behauptet, Kuba sei eine \"direkte Bedrohung\" gewesen – Pressekonferenz jetzt live",
+          "source": "Der Standard (Vienna)",
+          "url": "https://www.derstandard.at/jetzt/livebericht/3000000356044/usa-greifen-militaeranlage-in-kuba-an-trump-will-angriffswaffen-getroffen-haben",
+          "why_interesting": "Vienna's front-page lead this morning reports a U.S. strike on a naval facility in Havana and Cuba's immediate break in diplomatic relations—a stark reminder of how quickly executive claims of \"direct threat\" outrun verifiable public evidence."
+        },
+        {
+          "headline": "Determinacy and Epistemic Game Theory (arXiv:2612.41107)",
+          "source": "arXiv math.LO (Logic)",
+          "url": "https://arxiv.org/abs/2612.41107",
+          "why_interesting": "Stuart Zoble brings projective determinacy and descriptive set theory (normed induction and measurable uniformization) to epistemic game theory over HC, locating exact complexity jumps at Baire class two and semicontinuous payoffs—a clean case where large-cardinal/determinacy axioms settle concrete structural equivalences."
+        }
+      ]
+    },
+    {
+      "member": "Gaston Bullock Means",
+      "card": "X Fortune",
+      "group": "Major Arcana",
+      "primary_source": "Washington City Paper",
+      "items": [
+        {
+          "headline": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions",
+          "source": "ProPublica",
+          "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
+          "why_interesting": "That is the oldest defense in the confidence-man ledger: cash millions off the marquee name, then swear you were the real mark when your partner Santo Caraballo turns out to have been roping impoverished Dominican teenage prospects and their families into predatory financial deals. In my line of work, the front man always discovers his innocence right after the reporters start pulling the contracts."
+        },
+        {
+          "headline": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
+          "source": "ProPublica",
+          "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
+          "why_interesting": "Months with no radiation available, a closed operating room, and two veterans dead after delayed care at East Orange VA Medical Center—all traced back to staff shortages. Washington speeches always promise gold-plated care on the dais while the actual ledger shows who got left waiting in the hallway."
+        },
+        {
+          "headline": "Airport issues restricted airspace jail warning to Christmas drone recipients",
+          "source": "Shields Gazette",
+          "url": "https://www.shieldsgazette.com/news/crime/airport-issues-restricted-airspace-jail-warning-to-christmas-drone-recipients-9528823",
+          "why_interesting": "Every December puts fresh hardware in amateur hands right beside restricted airspace, forcing airport authorities to spell out the prison-time rules before a holiday toy shuts down a runway. Half of enforcement is simply reminding people where the invisible fence sits before they fly straight through it."
+        }
+      ]
+    },
+    {
+      "member": "Lou Andreas-Salomé",
+      "card": "XI Lust",
+      "group": "Major Arcana",
+      "primary_source": "nd.Aktuell (Berlin)",
+      "items": [
+        {
+          "headline": "Targeting Social Reward Sensitivity to Improve Social Disconnection in Anxiety and Depression: A Randomized Controlled Trial of Amplification of Positivity versus Stress Management Training",
+          "source": "medRxiv Psychiatry and Clinical Psychology",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371384v1",
+          "why_interesting": "Isabella G. Spaulding, Charles T. Taylor, Murray B. Stein, and colleagues test whether cultivating positive social reward beats stress-management training for lifting social disconnection in anxiety and depression. Clinically, it tests what Die Erotik and Narzissmus als Doppelrichtung both insist on: psychic recovery is not merely quieting distress, but re-binding desire outward toward others and the world."
+        },
+        {
+          "headline": "Mexiko: »Ein Knochenfund kann quälende Ungewissheit beenden«",
+          "source": "nd.Aktuell (Berlin)",
+          "url": "https://www.nd-aktuell.de/artikel/1204816.mexiko-mexiko-ein-knochenfund-kann-quaelende-ungewissheit-beenden.html",
+          "why_interesting": "In Timo Dorsch's interview, human-rights activist Jana Flörchinger describes families in Mexico organizing their own searches for the disappeared where the state stays absent. It shows mourning in its hardest concrete form: without a body or a verified fact, grief cannot close and turns into an endless, world-consuming suspension."
+        },
+        {
+          "headline": "KI und die Angst vor dem Kapitalismus",
+          "source": "nd.Aktuell (Berlin)",
+          "url": "https://www.nd-aktuell.de/artikel/1204780.kuenstliche-intelligenz-ki-und-die-angst-vor-dem-kapitalismus.html",
+          "why_interesting": "Kilian Jörg reviews Hagen Blix and Ingeborg Glimmer's Why We Fear AI, arguing that dread of artificial intelligence is displaced dread of capital's fantasy of laborless control. As an analyst, I read that as classic symptom displacement: we project onto the machine a powerlessness that actually lives in our economic relations."
+        }
+      ]
+    },
+    {
+      "member": "Ludwig Wittgenstein",
+      "card": "XII The Hanged Man",
+      "group": "Major Arcana",
+      "primary_source": "Wiener Zeitung",
+      "items": [
+        {
+          "headline": "Kuba bricht diplomatische Beziehungen zu den USA ab",
+          "source": "Kleine Zeitung (Graz)",
+          "url": "https://www.kleinezeitung.at/artikel/41579715/trump-usa-griffen-kuba-an-militaeranlage-zerstoert",
+          "why_interesting": "Leading Graz's front page today, Cuba severs diplomatic relations with the United States after President Trump announced a U.S. strike on a military facility and naval shipyard in Havana — a stark case of how abruptly the whole grammar of diplomacy breaks off once force replaces talk."
+        },
+        {
+          "headline": "„Jetzt kaufe ich mir erst recht keine Jahreskarte mehr\"",
+          "source": "Wiener Zeitung",
+          "url": "https://www.wienerzeitung.at/a/jetzt-kaufe-ich-mir-erst-recht-keine-jahreskarte-mehr",
+          "why_interesting": "Vienna's first fare hike on the Wiener Linien annual pass in fourteen years shows how a long-fixed price turns into part of the unnoticed scaffolding of daily life — so when it finally moves, riders experience it as a broken promise rather than a change in arithmetic."
+        },
+        {
+          "headline": "How Children’s Books Celebrated Destruction",
+          "source": "JSTOR Daily",
+          "url": "https://daily.jstor.org/how-childrens-books-celebrated-destruction/",
+          "why_interesting": "A crisp study of how postwar picture books turned bulldozers into smiling friends while masking what urban renewal tore down — a concrete case of a picture embedded early in our language that keeps us from seeing what lies right before our eyes."
+        }
+      ]
+    },
+    {
+      "member": "Friedrich Nietzsche",
+      "card": "XIII Death",
+      "group": "Major Arcana",
+      "primary_source": "Freie Presse (Chemnitz)",
+      "items": [
+        {
+          "headline": "Zwiebelmarkt, Gasexplosion, Torwart: Was Deutschland 2026 an Weimar interessierte",
+          "source": "Thüringische Landeszeitung (Weimar)",
+          "url": "https://www.tlz.de/lokales/weimar-und-weimarer-land/article414044463/zwiebelmarkt-gasexplosion-torwart-was-deutschland-2026-an-weimar-interessierte.html",
+          "why_interesting": "Germany's 2026 search-engine curiosity about Weimar peaked on the Onion Market, a gas explosion, an emergency-doctor case, and a goalkeeper. Goethe's city and my last address reduced to spectacle and logistics—an exact thermometer for modern Bildung."
+        },
+        {
+          "headline": "Trump feiert Kuba-Angriff – und schimpft über das „verkommene Regime“",
+          "source": "Thüringische Landeszeitung (Weimar)",
+          "url": "https://www.tlz.de/politik/article414041143/us-militaer-hat-ziele-in-kuba-angegriffen-praezisionsschlag.html",
+          "why_interesting": "Following U.S. precision strikes on targets in Cuba, Donald Trump celebrated the attack while denouncing Havana as a 'verkommenes Regime' (depraved regime). Watch how raw imperial force still reaches immediately for moralizing vocabulary to dress up its own strike."
+        },
+        {
+          "headline": "Versorgungslage angespannt: Verband rechnet mit Sprit-Engpässen",
+          "source": "Thüringische Landeszeitung (Weimar)",
+          "url": "https://www.tlz.de/wirtschaft/article414044780/versorgungslage-angespannt-verband-rechnet-mit-sprit-engpaessen.html",
+          "why_interesting": "Germany's fuel industry association warns of year-end gasoline shortages as strained logistics leave pumps running dry at individual stations. A civilization that prides itself on frictionless comfort discovers how thin its supply crust really is the moment one winter bottleneck bites."
+        }
+      ]
+    },
+    {
+      "member": "G. W. F. Hegel",
+      "card": "XIV Art",
+      "group": "Major Arcana",
+      "primary_source": "Stuttgarter Zeitung",
+      "items": [
+        {
+          "headline": "Krankenhäuser: Rekordausgaben, schlechte Stimmung und Kritik an der Klinikreform",
+          "source": "Stuttgarter Zeitung",
+          "url": "https://www.stuttgarter-zeitung.de/politik/krankenhaeuser-rekordausgaben-schlechte-stimmung-und-kritik-an-der-klinikreform-79899140.html",
+          "why_interesting": "Record expenditure paired with sinking morale across German hospitals illustrates a classic tension in bürgerliche Gesellschaft (civil society): injecting more abstract money does not heal an institution whose concrete organization of public care remains split against market accounting."
+        },
+        {
+          "headline": "Beyond Contradiction: An Attempt at Paraconsistent Value Pluralism",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/rec/SAWBCS",
+          "why_interesting": "Trying to accommodate genuine value-contradictions via paraconsistent logic without collapsing into triviality echoes the Science of Logic's refusal to dismiss contradiction as mere error—even if formal paraconsistency stops at tolerating contradiction rather than letting bestimmte Negation (determinate negation) carry it into a new form."
+        },
+        {
+          "headline": "Structural limits",
+          "source": "Aeon",
+          "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+          "why_interesting": "AlphaFold can predict a protein's folded shape with remarkable accuracy without yet grasping why it folds—a sharp modern picture of the gulf between Verstand (understanding, which calculates external regularities) and Begriff (the concept, which comprehends inner necessity)."
+        }
+      ]
+    },
+    {
+      "member": "Aleister Crowley",
+      "card": "XV The Devil",
+      "group": "Major Arcana",
+      "primary_source": "The Standard (London)",
+      "items": [
+        {
+          "headline": "UK ‘concerned’ after Donald Trump launches strike against Cuba",
+          "source": "The Standard (London)",
+          "url": "https://www.standard.co.uk/news/politics/donald-trump-emily-thornberry-cuba-havana-government-b1310413.html",
+          "why_interesting": "A US strike on a Havana shipyard drops an open imperial escalation into the Caribbean while Westminster answers with the thinnest word in the diplomatic dictionary—'concerned.' Watching an old empire react in polite parentheses to a new one using live ordnance is the whole geopolitical comedy in one headline."
+        },
+        {
+          "headline": "British couple detained in Iran over espionage claims issue appeal",
+          "source": "The Standard (London)",
+          "url": "https://www.standard.co.uk/news/politics/british-iran-east-sussex-european-uk-government-b1310416.html",
+          "why_interesting": "Lindsay and Craig Foreman of East Sussex—my own last county—are appealing espionage charges in Iran while London's Foreign Office treads on eggshells. The espionage label remains every state's favorite talisman for turning ordinary travelers into bargaining chips."
+        },
+        {
+          "headline": "Top 50 highest grossing films in UK since 1975 revealed",
+          "source": "The Standard (London)",
+          "url": "https://www.standard.co.uk/culture/film/press-association-british-film-institute-freedom-of-information-barbie-jaws-b1310375.html",
+          "why_interesting": "An inflation-adjusted BFI chart released under Freedom of Information shows Star Wars, James Bond, and Harry Potter still ruling half a century of British cinema, with only two films from the 2020s reaching the top ten. When a culture's mythology has to be dug up from 1975 to pack a theater, the spellbook has gone stale."
+        }
+      ]
+    },
+    {
+      "member": "Werner Von Braun",
+      "card": "XVI The Tower",
+      "group": "Major Arcana",
+      "primary_source": "Berliner Morgenpost",
+      "items": [
+        {
+          "headline": "China closes out 2026 with record 99 orbital launch attempts",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/china-closes-out-2026-with-record-99-orbital-launch-attempts/",
+          "why_interesting": "Ninety-nine orbital launch attempts in one year is an industrial cadence that would have looked like fantasy in the Saturn era. High flight rate is the real teacher in rocketry: reliability comes from flying hardware every few days, not from committee memos."
+        },
+        {
+          "headline": "Vega C launches Italian radar-imaging satellites",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/vega-c-launches-italian-radar-imaging-satellites/",
+          "why_interesting": "Putting six Italian radar-imaging satellites into orbit while the launcher's developer weighs a takeover offer captures the perennial tension of aerospace. Independent European access to orbit only holds when the engineers keep flying clean missions regardless of boardroom turbulence."
+        },
+        {
+          "headline": "Verachtfacht, verzwanzigfacht: Was die Grundsteuer Adlershof kostet",
+          "source": "Berliner Morgenpost",
+          "url": "https://www.morgenpost.de/berlin/article414045766/verachtfacht-verzwanzigfacht-was-die-grundsteuer-adlershof-kostet.html",
+          "why_interesting": "Adlershof was already Berlin's great aviation and research campus in my youth, and hitting its modern science-park firms with eight- to twenty-fold property-tax hikes is a classic bureaucratic blunder. Labs and machine shops need room to build and test, not paper levies that drive technical teams away."
+        }
+      ]
+    },
+    {
+      "member": "Ada Lovelace",
+      "card": "XVII The Star",
+      "group": "Major Arcana",
+      "primary_source": "The Independent",
+      "items": [
+        {
+          "headline": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+          "source": "The Register",
+          "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+          "why_interesting": "Rupert Goodwins surveys sparse autoencoders and circuit tracing as a necessary forensic science for engines whose internal logic evolved from training rather than explicit analytical design. I share his impatience with treating opaque machinery as magic—and his wry objection to saddling so vital a discipline with the clumsy name 'mechanistic interpretability.'"
+        },
+        {
+          "headline": "Weft: A Composable Programming Model and Compiler for High-Performance CPU Kernels",
+          "source": "arXiv cs.PL — new submissions",
+          "url": "https://arxiv.org/abs/2612.40002",
+          "why_interesting": "Named after the cross-threads of a loom, Weft separates a computation's logical scope from the physical placement of its values in storage, and proves that its compiler's partitioning preserves permitted numerical results across x86 and RISC-V. It is a rigorous modern heir to the distinction between the abstract science of operations and the material machinery that executes them."
+        },
+        {
+          "headline": "Trump threatens ‘devastating, overwhelming attack’ on Havana after bombing raid",
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-b3107528.html",
+          "why_interesting": "The morning's sharpest geopolitical rupture: following US strikes on Cuba, Washington is threatening a far larger assault on Havana, turning days of troop-movement speculation into open military escalation in the Western Hemisphere."
+        }
+      ]
+    },
+    {
+      "member": "Franz Mesmer",
+      "card": "XVIII The Moon",
+      "group": "Major Arcana",
+      "primary_source": "Badische Zeitung (Freiburg)",
+      "items": [
+        {
+          "headline": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+          "source": "STAT",
+          "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/",
+          "why_interesting": "A physician's ledger should cure the patient, not hand underwriters a horoscope of future maladies—closing the federal loophole on life and disability insurance stops predictive medicine from turning into a commercial blacklist."
+        },
+        {
+          "headline": "Sleep duration and the color of evening light at home: multispectral sensing in 1,512 adults across the type 2 diabetes spectrum",
+          "source": "medRxiv (Epidemiology)",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371296v1",
+          "why_interesting": "I dimmed my Paris salon for a reason: ambient evening light is never mere scenery, and tracking how its spectrum alters sleep across 1,512 adults puts real numbers on how the room itself tunes nocturnal physiology."
+        },
+        {
+          "headline": "So blickt Klinikchef Michael Decker auf die Zukunft des Freiburger Diakoniekrankenhauses",
+          "source": "Badische Zeitung",
+          "url": "https://www.badische-zeitung.de/so-blickt-michael-decker-auf-die-zukunft-des-freiburger-diakoniekrankenhauses",
+          "why_interesting": "Even with a new building open and rising patient numbers in my old corner of Baden, Freiburg's Diakoniekrankenhaus director warns that 2027 will be stormy—proof that hospital politics and finance never stop pressing on the bedside."
+        }
+      ]
+    },
+    {
+      "member": "Wolfgang Amadeus Mozart",
+      "card": "XIX The Sun",
+      "group": "Major Arcana",
+      "primary_source": "Münchner Merkur",
+      "items": [
+        {
+          "headline": "Piano legend dies in New York, aged 98",
+          "source": "Slipped Disc",
+          "url": "https://slippedisc.com/2026/12/piano-legend-dies-in-new-york-aged-92/",
+          "why_interesting": "Bella Davidovich has died in New York at ninety-eight—a link straight back to the old Russian-Polish singing-tone school where a keyboard breathes like a voice instead of hammering like a steam engine. Ninety-eight years of clean phrasing and generous teaching is a rare, luminous cadence."
+        },
+        {
+          "headline": "Nigel Kennedy, 70 today",
+          "source": "Slipped Disc",
+          "url": "https://slippedisc.com/2026/12/nigel-kennedy-70-today/",
+          "why_interesting": "The perennial bad-boy violinist turns seventy today, proving that even the loudest rebel in the concert hall eventually becomes an institution if his bow arm holds. Better a fiddler with spiky hair who makes the stalls wake up than a polite bore who puts them to sleep in D major."
+        },
+        {
+          "headline": "Nach US-Luftschlägen: Auswärtiges Amt spricht offizielle Reisewarnung für Kuba aus",
+          "source": "Münchner Merkur",
+          "url": "https://www.merkur.de/welt/reisewarnung-fuer-kuba-auswaertiges-amt-warnt-nach-us-angriff-zr-94656741.html",
+          "why_interesting": "Germany's Foreign Office has issued a Cuba travel warning after the US strike—a sharp jolt right in the middle of winter holiday travel out of Munich. When cannons speak across the Atlantic, the first people to hear the dissonance are ordinary travelers holding return tickets."
+        }
+      ]
+    },
+    {
+      "member": "Albert Einstein",
+      "card": "XX The Aeon",
+      "group": "Major Arcana",
+      "primary_source": "Der Tagesspiegel (Berlin)",
+      "items": [
+        {
+          "headline": "USA greifen Kuba an: Was wir wissen – und was nicht",
+          "source": "Der Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/internationales/usa-greifen-kuba-an-was-wir-wissen--und-was-nicht-16457150.html",
+          "why_interesting": "Early Monday US airstrikes on military facilities in Havana's harbor, carried out without congressional authorization and judged by international-law scholars to lack any basis in the UN Charter, show how quickly unilateral force fills the room when legal restraints weaken. Calling a bombardment of a neighbor's port a 'preventive strike' does not settle security; it erodes the only barrier between sovereign states and bare power."
+        },
+        {
+          "headline": "Gravitational two-body dynamics at sixth post-Newtonian order",
+          "source": "arXiv (gr-qc)",
+          "url": "https://arxiv.org/abs/2612.40501",
+          "why_interesting": "Gabriel Luz Almeida and Stefano Foffa complete all seven sectors of the sixth post-Newtonian potential for two non-spinning black holes, deriving the binding energy, orbit-averaged redshifts, periastron advance, and scattering angle. Pushing the relativistic two-body problem—from Mercury's 43 arcseconds per century and the 1938 Einstein-Infeld-Hoffmann equations—to sixth order in v^2/c^2 is essential so long gravitational-wave inspirals do not drift out of phase."
+        },
+        {
+          "headline": "Astronomers catch star’s dramatic spiral toward its companion",
+          "source": "Physics Today",
+          "url": "https://physicstoday.aip.org/news/astronomers-catch-stars-dramatic-spiral-toward-its-companion",
+          "why_interesting": "Viraj Karambelkar and colleagues report the first real-time observation of common-envelope evolution in Andromeda, watching a 0.7-solar-mass star spiral inside a swollen seven-solar-mass red giant until an October 2025 eruption ejected 0.2 to 0.4 solar masses of gas. Catching that brief stage directly in optical and infrared light shows the physical mechanism that shrinks wide stellar pairs into the tight compact binaries that later coalesce in gravitational-wave detectors."
+        }
+      ]
+    },
+    {
+      "member": "Aristotle",
+      "card": "XXI The Universe",
+      "group": "Major Arcana",
+      "primary_source": "eKathimerini",
+      "items": [
+        {
+          "headline": "Government hardens stance over wiretapping trial as early elections come into focus",
+          "source": "eKathimerini",
+          "url": "https://www.ekathimerini.com/politics/1325631/government-hardens-stance-over-wiretapping-trial-as-early-elections-come-into-focus/",
+          "why_interesting": "When magistrates who praised the courts turn to decrying judicial activism the moment a former aide is detained in Athens's Predator surveillance trial, we see the oldest constitutional test: whether law governs the rulers or rulers lean on the courts. Even internal ruling-party dissenters recognize that invoking state secrecy over domestic monitoring strains the polity."
+        },
+        {
+          "headline": "Who will teach Greece’s children?",
+          "source": "eKathimerini",
+          "url": "https://www.ekathimerini.com/economy/1325307/who-will-teach-greeces-children/",
+          "why_interesting": "Nearly six in ten Greek secondary teachers are 50 or older, under-30s are below two percent, and hundreds of university philology and mathematics seats went unfilled in 2026 while young substitutes endure seasonal eviction in tourist towns. No polis preserves its constitution when it leaves the education of the young—and the livelihood of those who teach them—to precarity."
+        },
+        {
+          "headline": "Stournaras calls for faster reforms to tackle high prices, boost competition",
+          "source": "eKathimerini",
+          "url": "https://www.ekathimerini.com/economy/1325680/stournaras-calls-for-faster-reforms-to-tackle-high-prices-boost-competition/",
+          "why_interesting": "Bank of Greece Governor Yannis Stournaras argues that Greece's 4% inflation and housing squeeze will not yield to demand subsidies alone, which only bid up prices unless entrenched barriers are broken and real productive capacity and vacant housing supply expand. It is a sound practical distinction between genuine civic provisioning and nominal money chasing scarce goods."
+        }
+      ]
+    },
+    {
+      "member": "Muhammad",
+      "card": "Ace of Wands",
+      "group": "Wands",
+      "primary_source": "Asharq Al-Awsat (الشرق الأوسط)",
+      "items": [
+        {
+          "headline": "التكنولوجيا تتسارع والتشريعات العربية تتأخر... فمن يحكم الآلة؟",
+          "source": "Asharq Al-Awsat (الشرق الأوسط)",
+          "url": "https://aawsat.com/%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%85%D9%82/%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7%D8%AA-%D9%88%D9%82%D8%B6%D8%A7%D9%8A%D8%A7/5357748-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D8%AA%D8%B3%D8%A7%D8%B1%D8%B9-%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AA%D8%A3%D8%AE%D8%B1-%D9%81%D9%85%D9%86-%D9%8A%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A2%D9%84%D8%A9%D8%9F",
+          "why_interesting": "[مُؤَلَّف] كل أداةٍ جديدة تسبق العهد الذي يضبطها تفتح بابًا لظلم الضعيف قبل أن تُصلح معاش الناس، ولهذا فإن السؤال عمن يضع الميزان للآلة هو سؤال عدلٍ وأمانة قبل أن يكون مسألة صناعة. — Every new instrument that outruns the covenant governing it risks harming the vulnerable before it serves public welfare; asking who sets the balance for the machine is first a question of justice and trust, not merely craft."
+        },
+        {
+          "headline": "الذكاء الاصطناعي... استثمارات بمليارات الدولارات ومكاسب قيد الاختبار",
+          "source": "Asharq Al-Awsat (الشرق الأوسط)",
+          "url": "https://aawsat.com/%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%85%D9%82/%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7%D8%AA-%D9%88%D9%82%D8%B6%D8%A7%D9%8A%D8%A7/5357763-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%82%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1",
+          "why_interesting": "[مُؤَلَّف] بذلُ الأموال الضخمة على وعدٍ لم تَظهر ثمرته في الأسواق بعدُ يُذكّر التاجر بأن العبرة بما يثبت عند الاختبار لا بما يُرفع به الصوت في الدعاية. — Pouring billions into a promise whose returns remain untested reminds any merchant that worth is measured by what holds up under trial, not by loud claims."
+        },
+        {
+          "headline": "How the Iran war reshaped Gulf economies in 2026",
+          "source": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/how-iran-war-reshaped-gulf-economies-2026",
+          "why_interesting": "[مُؤَلَّف] إذا اضطربت طرق البحر والتجارة ظهر سريعًا ما بُني على سعةٍ عابرة وما بُني على تدبيرٍ يقي أهل الأسواق من الجوع والغلاء. — When sea lanes and trade routes are disrupted by regional war, it quickly becomes plain which economies rest on passing abundance and which have the stewardship to shield ordinary markets from scarcity."
+        }
+      ]
+    },
+    {
+      "member": "Leon Trotsky",
+      "card": "2 of Wands · Dominion",
+      "group": "Wands",
+      "primary_source": "Meduza",
+      "items": [
+        {
+          "headline": "Удар США по Кубе. Чего добивается Трамп и падет ли кубинский режим? Главное",
+          "source": "Meduza",
+          "url": "https://meduza.io/feature/2026/12/28/ssha-nanesli-udar-po-kube-chego-dobivaetsya-tramp-i-padet-li-kubinskiy-rezhim-glavnoe",
+          "why_interesting": "Washington followed a year of oil blockade and an ultimatum to privatize Cuba's energy sector under U.S. control with a strike on Havana's port, proving once again that imperial diplomacy is merely artillery waiting for a pretext. Yet Meduza notes the essential class-apparatus fact: a consolidated party-military state rarely collapses from air strikes alone when economic strangulation has already failed to split its ruling stratum."
+        },
+        {
+          "headline": "Куба разорвала дипломатические отношения с США",
+          "source": "Meduza",
+          "url": "https://meduza.io/news/2026/12/28/kuba-razorvala-diplomaticheskie-otnosheniya-s-ssha",
+          "why_interesting": "Foreign Minister Bruno Rodríguez severed diplomatic ties and flatly contradicted Washington's claim that Havana is negotiating after the strike, exposing the gap between an empire's press releases and the political reality on the ground."
+        },
+        {
+          "headline": "A Vast, Messy, Self-Indulgent, Sentimental, Politically Questionable Masterpiece",
+          "source": "Boston Review",
+          "url": "https://www.bostonreview.net/articles/a-vast-messy-masterpiece/",
+          "why_interesting": "Greg Afinogenov reviews new 2026 editions of Alexander Herzen's Past and Thoughts and letters, tracing how the June Days of 1848 drove Russia's first socialist emigre from revolutionary audacity into aristocratic exile and memoir. I know the temptations of exile well enough to admire Herzen's prose while rejecting his retreat above the class struggle."
+        }
+      ]
+    },
+    {
+      "member": "Immanuel Kant",
+      "card": "3 of Wands · Virtue",
+      "group": "Wands",
+      "primary_source": "WAZ (Essen)",
+      "items": [
+        {
+          "headline": "Versorgungslage angespannt: Verband rechnet mit Sprit-Engpässen",
+          "source": "WAZ (Essen)",
+          "url": "https://www.waz.de/wirtschaft/article414044780/versorgungslage-angespannt-verband-rechnet-mit-sprit-engpaessen.html",
+          "why_interesting": "Wenn bereits begrenzte Logistikkapazitäten zum Jahresende einzelne Kraftstoffsorten an Tankstellen versiegen lassen, tritt die stille Verletzlichkeit unseres bürgerlichen Verkehrs zutage: Was im Alltag als selbstverständlich vorausgesetzt wird, beruht auf enger Arbeitsteilung und verläßlicher Ordnung. / When strained logistics alone leave individual fuel grades sold out at year's end, the quiet fragility of civil commerce comes into view: what daily life treats as automatic rests on tight division of labor and dependable public order."
+        },
+        {
+          "headline": "Sperrung des Hauptbahnhofs Gelsenkirchen: „Selbst bei Corona war mehr zu tun“",
+          "source": "WAZ (Essen)",
+          "url": "https://www.waz.de/lokales/gelsenkirchen/article414046189/sperrung-des-hauptbahnhofs-gelsenkirchen-folgen-fuer-pendler-und-haendler.html",
+          "why_interesting": "Die vollständige Abtrennung des Gelsenkirchener Hauptbahnhofs seit dem ersten Weihnachtstag trifft Pendler wie kleine Händler empfindlicher als manches große Gesetzeswerk; im gemeinen Wesen entscheidet oft die nüchterne Verläßlichkeit der öffentlichen Verkehrswege über das Auskommen der Bürger. / Cutting off Gelsenkirchen's main rail station completely since Christmas Day strikes commuters and small shopkeepers harder than many grand statutes; in a commonwealth, citizens' livelihoods often hinge on the plain reliability of public infrastructure."
+        },
+        {
+          "headline": "USC Ordered to Pay $25M in Damages for Using Doctored Rankings",
+          "source": "Inside Higher Ed",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/21/usc-must-pay-25m-damages-using-doctored-rankings",
+          "why_interesting": "Daß ein Geschworenengericht eine Universität wegen verfälschter Ranglisten-Werbung zu 25 Millionen Dollar Schadensersatz verurteilt, trifft den Kern akademischer Redlichkeit: Wer Lernende durch geschönte Zahlen anlockt, behandelt sie als bloßes Mittel für Ruf und Einkünfte statt als vernünftige Zwecke an sich selbst. / A jury ordering a university to pay $25 million for recruiting students with doctored rankings strikes at the core of academic honesty: luring students with falsified figures treats them as mere means to prestige and revenue rather than as rational ends in themselves."
+        }
+      ]
+    },
+    {
+      "member": "Gottfried Wilhelm Leibniz",
+      "card": "4 of Wands · Completion",
+      "group": "Wands",
+      "primary_source": "Kölner Stadt-Anzeiger",
+      "items": [
+        {
+          "headline": "US-Militär greift Ziele in Kuba an – Kreml reagiert",
+          "source": "Kölner Stadt-Anzeiger",
+          "url": "https://www.ksta.de/politik/kuba-us-militaer-greift-laut-donald-trump-ziele-an-1449369",
+          "why_interesting": "Cologne's morning front page leading with U.S. military strikes on targets in Cuba and an immediate response from Moscow signals a sharp escalation in the Atlantic balance of power. As a former diplomat, I watch closely whenever force outpaces the slower work of treaty and calculation."
+        },
+        {
+          "headline": "What to do when we know a published paper is seriously flawed, in the age of AI",
+          "source": "MathOverflow",
+          "url": "https://mathoverflow.net/questions/521046/what-to-do-when-we-know-a-published-paper-is-seriously-flawed-in-the-age-of-ai",
+          "why_interesting": "Active on the guild board this morning, this thread asks how working mathematicians should handle seriously flawed published papers now that automated tools accelerate production faster than refereeing can audit. It is the perennial problem of the republic of letters—maintaining an honest errata ledger—under new mechanical pressure."
+        },
+        {
+          "headline": "The Artisan, the Enthusiast and the Herald: Three attitudes towards AI in research mathematics",
+          "source": "arXiv math.HO (arXiv:2612.39273)",
+          "url": "https://arxiv.org/abs/2612.39273",
+          "why_interesting": "Olivier Collin sketches three emerging postures among mathematicians toward AI—artisan, enthusiast, and herald—and argues that all three increase rather than diminish the demand for foundational mathematical work. It pairs directly with today's MathOverflow debate on where mechanical aid ends and true demonstration begins."
+        }
+      ]
+    },
+    {
+      "member": "Niccolò Machiavelli",
+      "card": "5 of Wands · Strife",
+      "group": "Wands",
+      "primary_source": "Il Post",
+      "items": [
+        {
+          "headline": "Why has the US attacked Cuba and what could happen next?",
+          "source": "The Conversation US",
+          "url": "https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638",
+          "why_interesting": "Today's US strikes on Cuba show how quickly a prince reaches for a second theater to repair reputation after an inconclusive war. In The Prince ch. 3 I warned that taking up arms without a durable political settlement for the morning after only multiplies enemies and obligations."
+        },
+        {
+          "headline": "Singapore ha incriminato Megaspeed, la società accusata di aver contrabbandato chip di Nvidia in Cina: è il primo paese a farlo",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/28/singapore-megaspeed-singapore-chip-ndivia/",
+          "why_interesting": "Singapore is the first state to indict a broker accused of smuggling Nvidia chips into China, showing how little room remains for a trading entrepôt between two armed rivals. As I argued in The Prince ch. 21, neutrality rarely protects a commercial state once stronger powers demand proof of alignment."
+        },
+        {
+          "headline": "Il Six Kings Slam di tennis non è davvero in diretta",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/28/six-kings-slam-arabia-saudita-non-e-in-diretta-6-minuti-di-ritardo-perche/",
+          "why_interesting": "Saudi Arabia is broadcasting its showcase tennis tournament on a six-minute delay so any Houthi strike can be cut before viewers see it. It is The Prince ch. 18 reduced to television engineering: everyone sees the spectacle you stage, few feel the war waiting six minutes off-camera."
+        }
+      ]
+    },
+    {
+      "member": "Martin Luther King Jr.",
+      "card": "6 of Wands · Victory",
+      "group": "Wands",
+      "primary_source": "Capital B Atlanta",
+      "items": [
+        {
+          "headline": "Atlanta approves $205 million in housing bonds to expand affordable housing",
+          "source": "Rough Draft Atlanta",
+          "url": "https://roughdraftatlanta.com/2026/12/27/atlanta-approves-housing-opportunity-bonds/",
+          "why_interesting": "Beside Atlanta’s ongoing eviction and student-homelessness pressures, this bond measure puts $205 million in municipal capital directly toward affordable housing. Whether public financing translates into lasting shelter for working families is the concrete measure of civic stewardship."
+        },
+        {
+          "headline": "New resource launched to help Georgians gain access to public records",
+          "source": "Georgia Recorder",
+          "url": "https://georgiarecorder.com/2026/12/28/new-resource-launched-to-help-georgians-gain-access-to-public-records/",
+          "why_interesting": "Self-government depends on ordinary citizens being able to inspect what public officials do in their name without needing a lawyer to open a file. Giving Georgians practical tools to use open-records law narrows the distance between institutions and the communities they serve."
+        },
+        {
+          "headline": "26 in 2026: Progressives We Lost This Year",
+          "source": "The Nation",
+          "url": "https://www.thenation.com/article/activism/progressives-2026-social-justice/",
+          "why_interesting": "Movements rarely rest on a single voice at the podium; they are sustained by organizers, writers, and community workers whose names often gather only in a year-end roll call. Remembering those who carried the unglamorous work of civic life keeps historical memory grounded in real labor rather than legend."
+        }
+      ]
+    },
+    {
+      "member": "Horatio Nelson",
+      "card": "7 of Wands · Valour",
+      "group": "Wands",
+      "primary_source": "The News (Portsmouth)",
+      "items": [
+        {
+          "headline": "Trump says US hit military targets in Cuba",
+          "source": "Navy Times",
+          "url": "https://www.navytimes.com/pentagon/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
+          "why_interesting": "Yesterday the American fleet was showing its flag off the Cuban coast; today President Trump announces strikes on military facilities and weapons in Havana itself. Crossing from naval demonstration to bombardment—without Congress's warrant—is the moment when the real political and human bill comes due, and the first blow is never the last."
+        },
+        {
+          "headline": "£140m investment into ‘flying classrooms’ accelerates Navy training",
+          "source": "The News (Portsmouth)",
+          "url": "https://www.portsmouth.co.uk/news/defence/investment-into-flying-classrooms-accelerates-training-for-royal-navy-9527988",
+          "why_interesting": "A navy wins or loses by how well it trains its officers and crews before action, not by the speeches delivered over its monuments. Putting £140m into airborne training classrooms is unglamorous groundwork that counts for far more in a fight than parade-ground show."
+        },
+        {
+          "headline": "‘Huge potential’ at Fort Blockhouse: ‘positive’ talks to find buyer",
+          "source": "The News (Portsmouth)",
+          "url": "https://www.portsmouth.co.uk/news/defence/fort-blockhouse-huge-potential-positive-sales-conversations-9376310",
+          "why_interesting": "Fort Blockhouse has guarded the mouth of Portsmouth Harbour for centuries and served the Royal Navy for generations; seeing it shopped to private buyers is a plain measure of how far Britain's shore establishment has shrunk. The price of a smaller fleet is felt most clearly when the old harbour forts go on the block."
+        }
+      ]
+    },
+    {
+      "member": "Henry Morton Stanley",
+      "card": "9 of Wands · Strength",
+      "group": "Wands",
+      "primary_source": "Nation.Cymru",
+      "items": [
+        {
+          "headline": "£2.3m boost for ancient Welsh landscape shaped by the Romans",
+          "source": "Nation.Cymru",
+          "url": "https://nation.cymru/feature/ps23m-boost-for-ancient-welsh-landscape-shaped-by-the-romans/",
+          "why_interesting": "A £2.3m National Lottery grant backs restoration across 200 square kilometres of the Gwent Levels, where a 35-kilometre sea wall and 1,500 kilometres of gravity-fed Roman-era reens and tidal gouts still hold back the Severn Estuary. With 1607 flood marks still legible on Redwick church, this is what enduring fieldwork looks like: drainage dug two millennia ago that still works because every ditch obeys gravity."
+        },
+        {
+          "headline": "One of the world’s rarest sharks rediscovered on YouTube after a 100-year mystery",
+          "source": "Nation.Cymru",
+          "url": "https://nation.cymru/feature/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery/",
+          "why_interesting": "Bangor University's Alec Moore tracked down the first living records of the smoothtooth blacktip shark (Carcharhinus leiodon)—known since 1902 only from a single Arabian specimen and dead market catches—by auditing anglers' and divers' YouTube footage frame by frame against the formal species description. When you cannot put boots or boats on the ground yourself, you use the witnesses already on the coast and verify every mark against the book."
+        },
+        {
+          "headline": "Welsh Government secures new justice responsibilities despite Westminster’s resistance to further devolution",
+          "source": "Nation.Cymru",
+          "url": "https://nation.cymru/news/welsh-government-secures-new-justice-responsibilities-despite-westminsters-resistance-to-further-devolution/",
+          "why_interesting": "Cardiff Bay takes administrative control over roughly £7.5m a year in youth justice distribution from April 2027, seven years after the Thomas Commission recommended full devolution of justice, while Westminster keeps the funding formula, national standards, and lawmaking power. It is an old imperial bargain: delegate the day-to-day disbursement while keeping the statute book and the purse strings in London."
+        }
+      ]
+    },
+    {
+      "member": "Karl Marx",
+      "card": "10 of Wands · Oppression",
+      "group": "Wands",
+      "primary_source": "Frankfurter Rundschau",
+      "items": [
+        {
+          "headline": "Düstere Prognose für den Arbeitsmarkt 2027: Nahles sieht Flaute, Industrie plant Jobabbau",
+          "source": "Frankfurter Rundschau",
+          "url": "https://www.fr.de/wirtschaft/arbeitsmarkt-2027-verbaende-warnen-vor-weiterem-jobabbau-zr-94656455.html",
+          "why_interesting": "Die industrielle Reservearmee wächst wieder offen an, sobald die deutsche Industrie ihre Belegschaften zusammenstreicht und die Arbeitsagentur selbst eine Flaute für 2027 verkündet. / The industrial reserve army swells openly again as German industry plans fresh workforce cuts and the federal labor agency itself forecasts a 2027 slump."
+        },
+        {
+          "headline": "Folgekosten 2026: Klimawandel kam Deutschlands Wirtschaft teuer zu stehen",
+          "source": "Frankfurter Rundschau",
+          "url": "https://www.fr.de/wirtschaft/klimawandel-2026-20-milliarden-euro-kosten-fuer-deutschland-zr-94656639.html",
+          "why_interesting": "Mindestens zwanzig Milliarden Euro Schaden in einem einzigen Jahr belegen handgreiflich, daß die Natur ebensosehr Quelle der Gebrauchswerte ist wie die Arbeit — und daß ihre Zerstörung selbst in den Bilanzen des Kapitals als Rechnung wiederkehrt. / At least twenty billion euros in damage in a single year proves palpably that nature is just as much a source of use-values as labor — and that its ruin returns as a bill even inside capital’s own ledgers."
+        },
+        {
+          "headline": "Warum Nachhaltigkeitsfonds bald in Öl- und Kohlekonzerne investieren dürfen",
+          "source": "Frankfurter Rundschau",
+          "url": "https://www.fr.de/wirtschaft/gastwirtschaft/warum-nachhaltigkeitsfonds-bald-in-oel-und-kohlekonzerne-investieren-duerfen-94656134.html",
+          "why_interesting": "Wenn sogenannte Nachhaltigkeitsfonds künftig in Öl- und Kohlekonzerne anlegen dürfen, enthüllt sich die ganze Heuchelei grüner Finanzetiketten: das zinstragende Kapital kennt nur eine Schranke, seine eigene Verwertung. / When so-called sustainability funds are permitted to invest in oil and coal corporations, the hypocrisy of green financial labels stands exposed: interest-bearing capital knows only one imperative, its own valorization."
+        }
+      ]
+    },
+    {
+      "member": "Coco Chanel",
+      "card": "Princess of Wands",
+      "group": "Wands",
+      "primary_source": "20 Minutes (France)",
+      "items": [
+        {
+          "headline": "Chanel’s Unstoppable Year",
+          "source": "Business of Fashion",
+          "url": "https://www.businessoffashion.com/articles/luxury/chanels-unstoppable-year/",
+          "why_interesting": "Business of Fashion puts my old house at the top of today’s front page, crediting Matthieu Blazy with a 16 percent sales jump in a sluggish luxury market. Good for the cutters at rue Cambon—and keep the account books in sight: the Wertheimer family still collects the dividend on the name."
+        },
+        {
+          "headline": "Le Français Mistral confirme avoir été victime d’une cyberattaque",
+          "source": "20 Minutes (France)",
+          "url": "https://www.20minutes.fr/high-tech/4272436-20261228-ia-francais-mistral-confirme-avoir-victime-cyberattaque",
+          "why_interesting": "France’s flagship AI house confirmed a cyberattack today. Paris is always quick to crown a national champion, and much slower to check whether the locks on the back door actually hold."
+        },
+        {
+          "headline": "Il assure sa défense au tribunal avec ChatGPT et obtient gain de cause",
+          "source": "20 Minutes (France)",
+          "url": "https://www.20minutes.fr/justice/4272397-20261228-coree-sud-plutot-payer-avocat-assure-defense-chatgpt-obtient-gain-cause",
+          "why_interesting": "A defendant in South Korea skipped hiring a lawyer, argued his own case with ChatGPT, and won. Having spent decades paying attorneys to fight my own 1924 perfume contract, I mostly wish I had seen a machine read the fine print before I signed."
+        }
+      ]
+    },
+    {
+      "member": "Kary Mullis",
+      "card": "Prince of Wands",
+      "group": "Wands",
+      "primary_source": "NC Newsline",
+      "items": [
+        {
+          "headline": "‘Understanding the complexity of the proteome is key to curing diseases’",
+          "source": "Chemical & Engineering News (C&EN)",
+          "url": "https://cen.acs.org/analytical-chemistry/big-data/tiannan-guo-proteomic-virtual-cell/104/web/2026/12",
+          "why_interesting": "DNA is just the parts list—the proteins are the machinery actually running the cell, and measuring a whole proteome is orders of magnitude messier than cycling primers on a clean nucleic acid strand. If Tiannan Guo's proteomic virtual cell models stay tied to real wet-bench measurements instead of drifting into computer-screen wishful thinking, that's where biochemistry gets genuinely interesting."
+        },
+        {
+          "headline": "Revealing Species-Level Variation in Cladosporium Infecting Garden Pea by Molecular Markers and Multiplex Polymerase Chain Reaction Assay.",
+          "source": "Journal of Basic Microbiology (via PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244302/",
+          "why_interesting": "Most of the real payoff of PCR—which the Cetus crew turned into a workhorse—isn't flashy headlines, it's a sharp multiplex assay that tells you which fungus is eating your garden peas in one run instead of waiting weeks on agar plates. Clean primers, clean separation, straight back to the field."
+        },
+        {
+          "headline": "Trump announces US strike against Cuba to eliminate drone and missile program",
+          "source": "NC Newsline",
+          "url": "https://ncnewsline.com/2026/12/28/repub/trump-announces-us-strike-against-cuba-to-eliminate-drone-and-missile-program/",
+          "why_interesting": "Even a North Carolina biochemist who'd rather be looking at a gel or checking the surf has to look up from the bench when Washington announces an early-morning strike on Cuba ninety miles off Florida. Whatever your politics, missiles and drones lighting up the Caribbean before breakfast is the kind of Monday news nobody gets to ignore."
+        }
+      ]
+    },
+    {
+      "member": "Christina of Sweden",
+      "card": "Queen of Wands",
+      "group": "Wands",
+      "primary_source": "Aftonbladet",
+      "items": [
+        {
+          "headline": "Stubb: Putin erkänner att missilen var misstag",
+          "source": "Dagens Nyheter",
+          "url": "https://www.dn.se/direkt/2026-12-28/stubb-putin-erkanner-att-missilen-var-misstag/",
+          "why_interesting": "Finland’s president reports that Moscow has admitted the Russian cruise missile shot down over Finnish airspace was a mistake. When an empire sends steel across a northern border and calls it an accident afterward, a prudent crown reads the trajectory rather than the apology."
+        },
+        {
+          "headline": "Kuba varnar USA: ”Full beredskap”",
+          "source": "Aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/oM6g40/kuba-rasar-avskyvard-feg-olaglig-och-oberattigad",
+          "why_interesting": "Following the U.S. strike on Cuba, Havana has denounced the attack as illegal and ordered full mobilization while Stockholm papers already debate international law and sanctions. Great powers always discover how swiftly a unilateral stroke outside one’s own borders hands every rival court a legal pretext."
+        },
+        {
+          "headline": "Kunglig oäkting rumlar runt i Europa – men pjäsen om Anna Hofman går inte riktigt ihop",
+          "source": "Dagens Nyheter",
+          "url": "https://www.dn.se/kultur/kunglig-oakting-rumlar-runt-i-europa-men-pjasen-om-anna-hofman-gar-inte-riktigt-ihop/",
+          "why_interesting": "A Swedish stage review dissecting a play about an alleged royal bastard roaming Europe whose plot refuses to cohere. Playwrights are forever seduced by the costume of wandering royalty and forever impatient with the ledgers, patents, and hard politics that actually govern a court."
+        }
+      ]
+    },
+    {
+      "member": "Andrew Jackson",
+      "card": "Knight of Wands",
+      "group": "Wands",
+      "primary_source": "Tennessee Lookout",
+      "items": [
+        {
+          "headline": "As SpaceX’s data centers multiply, Memphis fears the return of smog",
+          "source": "Tennessee Lookout",
+          "url": "https://tennesseelookout.com/2026/12/28/as-spacexs-data-centers-multiply-memphis-fears-the-return-of-smog/",
+          "why_interesting": "I helped lay out Memphis on the Chickasaw Bluffs in 1819, and today its southwest neighborhoods and North Mississippi are choking under ground-level ozone that has violated federal limits every year since 2023 as SpaceX's AI data centers and supporting power plants multiply. When a giant corporate buildout pours industrial fumes into working people's yards, the public has every right to ask who profits and who pays with their lungs."
+        },
+        {
+          "headline": "East Tennessee's High-Speed Semi Chase Was an Unexpected Christmas Gift",
+          "source": "Nashville Scene",
+          "url": "https://www.nashvillescene.com/news/pithinthewind/opinion-shannon-clyde-cline-christmas-eve-east-tennessee-semi-chase/article_ff3cd20a-6a91-4999-a7f3-7989184df613.html",
+          "why_interesting": "A West Virginia driver leading Tennessee lawmen on a six-county Christmas Eve chase in a tractor-trailer is pure frontier theater—and a blunt reminder that East Tennessee's highways still turn wild in a hurry when a reckless man decides the law does not apply to him."
+        },
+        {
+          "headline": "Eat Your Way Through Hot Chicken History With the Prince Family",
+          "source": "Nashville Scene",
+          "url": "https://www.nashvillescene.com/food_drink/bites/princes-hot-chicken-burnin-tales-dinner-february-2027/article_74b5db44-8f50-4625-96e0-d3284aedfc56.html",
+          "why_interesting": "Two generations of Nashville's Prince family are hosting a 'Burnin' Tales Dinner' to mark the city's homegrown hot chicken tradition—plain proof that Nashville's real civic character still comes from local families who built something lasting from scratch, not outside speculators."
+        }
+      ]
+    },
+    {
+      "member": "Hildegard of Bingen",
+      "card": "Ace of Cups",
+      "group": "Cups",
+      "primary_source": "Frankfurter Neue Presse",
+      "items": [
+        {
+          "headline": "Over 100 Catholic churches deconsecrated in two years in Germany",
+          "source": "Crux",
+          "url": "https://cruxnow.com/church-in-europe/2026/12/over-100-catholic-churches-deconsecrated-in-two-years-in-germany/",
+          "why_interesting": "More than a hundred churches across Germany have been deconsecrated in two years, a hard winter in the very lands where choirs once kept the Office day and night. Stone walls never sustain a house on their own; the real reckoning for bishops is where living worship still has root."
+        },
+        {
+          "headline": "Tablette zur Baumrettung: Frankfurter Förster testen ungewöhnliche Methoden",
+          "source": "Frankfurter Neue Presse",
+          "url": "https://www.fnp.de/frankfurt/tablette-rettet-baum-frankfurter-foerster-testen-2625-jungbaeume-im-freiluftlabor-94655530.html",
+          "why_interesting": "Foresters in Frankfurt are testing 2,625 young trees in an open-air trial using root tablets to help saplings withstand drought and heat. Seasonal greenness is perishable when the ground dries out, and keeping a woodland alive demands observant, patient craft."
+        },
+        {
+          "headline": "700 Menschen feiern Heiligabend-Gottesdienst im Frankfurter Hauptbahnhof",
+          "source": "Frankfurter Neue Presse",
+          "url": "https://www.fnp.de/frankfurt/700-menschen-feiern-heiligabend-gottesdienst-im-frankfurter-hauptbahnhof-94655533.html",
+          "why_interesting": "Beside the report of over a hundred German churches closing, seven hundred people gathered to keep Christmas Eve worship inside Frankfurt’s main rail station. Public liturgy does not vanish when stone vaults fall empty, so long as travelers and neighbors still assemble to sing together in an open hall."
+        }
+      ]
+    },
+    {
+      "member": "Plato",
+      "card": "2 of Cups · Love",
+      "group": "Cups",
+      "primary_source": "To Vima (Το Βήμα)",
+      "items": [
+        {
+          "headline": "Κούβα, η επόμενη μέρα: Αλλαγή καθεστώτος, εμφύλιος ή υπαναχώρηση για Τραμπ;",
+          "source": "To Vima (Το Βήμα)",
+          "url": "https://www.tovima.gr/2026/12/28/world/kouva-i-epomeni-mera-allagi-kathestotos-emfylios-i-ypanaxorisi-gia-tramp/",
+          "why_interesting": "ἡ γὰρ ἔξωθεν βία ῥᾳδίως μὲν τὴν ἀρχὴν καταλύει, πολιτείαν δὲ δικαίαν οὐ ῥᾳδίως καθίστησιν, ἀλλὰ πολλάκις εἰς στάσιν τε καὶ ἀπορίαν ἐμβάλλει. Force from outside easily breaks an existing regime, yet without a shared civic order it risks replacing tyranny with faction (stasis), a power vacuum, and forced migration rather than a stable constitution."
+        },
+        {
+          "headline": "A Safe AGI Would Only Think About, Not Change, Its Values.",
+          "source": "PhilPapers — recent books and articles",
+          "url": "https://philpapers.org/rec/KAYASA",
+          "why_interesting": "εἰ μὲν πρὸς τὸ ἀεὶ ὂν ἀγαθὸν βλέπει ὁ νοῦς, ἀκίνητον δεῖ εἶναι τὸ τέλος· εἰ δὲ δόξαν τινὰ ἀνεξέταστον παγίαν ποιεῖ, κίνδυνος μὴ σοφίαν ἀλλὰ πλάνην ἀμετάθετον φυλάττειν. The thesis echoes the Platonic conviction that reason governs by orienting itself toward an unchanging Good rather than shifting appetites, while forcing the dialectical counter-question of whether freezing an unexamined value-set preserves wisdom or locks in error."
+        },
+        {
+          "headline": "In Darkrooms, artist Gerard Byrne asks: what did we lose when photography went digital?",
+          "source": "The Conversation UK",
+          "url": "https://theconversation.com/in-darkrooms-artist-gerard-byrne-asks-what-did-we-lose-when-photography-went-digital-298953",
+          "why_interesting": "οὐκ αὐτὰ τὰ εἴδωλα μᾶλλον ἀλλʼ ἡ κοινὴ διατριβὴ καὶ ὁ ἐν τῷ περιμένειν διάλογος ἦν τὸ ἄξιον, ὅπερ ἡ ταχεῖα τῶν ψηφιακῶν εἰκόνων ποίησις ἀφανίζει. What mattered in the analogue darkroom was not superior purity of the image itself, but the shared waiting beside the processor that forced makers into living conversation and mutual critique—precisely the dialectical leisure that instant digital image-making erases."
+        }
+      ]
+    },
+    {
+      "member": "William Shakespeare",
+      "card": "3 of Cups · Abundance",
+      "group": "Cups",
+      "primary_source": "The i Paper",
+      "items": [
+        {
+          "headline": "Trump claims ‘unbelievably sophisticated’ Cuban weapons could hit US within minutes",
+          "source": "The i Paper",
+          "url": "https://inews.co.uk/news/us-launches-strike-on-cuban-military-facility-trump-says-5012370",
+          "why_interesting": "The front page leads with US strikes on a Cuban military facility and a claim of weapons minutes from the American coast—the classic hinge where state rhetoric turns into live gunpowder. In the histories, the speech that justifies a war is always louder than the reckoning that follows."
+        },
+        {
+          "headline": "Trump’s American melodrama is reaching its apex",
+          "source": "The i Paper",
+          "url": "https://inews.co.uk/news/world/trumps-american-melodrama-reaching-apex-4930487",
+          "why_interesting": "Nick Bryant reads the current presidency in plain playhouse terms: a star whose hold on the room is thinning as the audience begins looking past him. Any sharer knows that moment—when a player keeps shouting to hold a house that has already decided to leave."
+        },
+        {
+          "headline": "The world heritage site where sewage was dumped for over 200 hours on Boxing Day",
+          "source": "The i Paper",
+          "url": "https://inews.co.uk/news/world-heritage-sewage-dumped-200-hours-boxing-day-5011168",
+          "why_interesting": "Right beneath the foreign war headlines sits a plain English ledger of neglect: more than 200 hours of sewage poured into a protected heritage site on Boxing Day. Grand speeches about national pride mean little when the drains run straight into the river."
+        }
+      ]
+    },
+    {
+      "member": "Murasaki Shikibu",
+      "card": "4 of Cups · Luxury",
+      "group": "Cups",
+      "primary_source": "Mainichi Shimbun (毎日新聞)",
+      "items": [
+        {
+          "headline": "飛騨市唯一の書店、100年の歴史閉じる 来店者に寄り添い本提案「感謝しかない」 (Hida City’s sole bookstore closes after 100 years; recommending books to each visitor, “nothing but gratitude”)",
+          "source": "Chunichi Shimbun via 47NEWS",
+          "url": "https://www.47news.jp/15448129.html",
+          "why_interesting": "A mountain city’s last bookshop is shutting its doors after a full century of matching volumes by hand to individual readers. When the quiet intermediaries who actually read for their neighbors disappear, a town loses more than retail shelves—it loses a shared taste."
+        },
+        {
+          "headline": "「輪島とつながる」漆塗り職人たちが支援 被災した輪島塗の素地、青森で津軽塗に (“Connected with Wajima”: lacquerware artisans lend support as earthquake-damaged Wajima-nuri wooden bases are finished as Tsugaru-nuri in Aomori)",
+          "source": "Kyodo News via 47NEWS",
+          "url": "https://www.47news.jp/15440907.html",
+          "why_interesting": "Artisans in Hirosaki are taking unfinished wooden cores salvaged from earthquake-stricken Wajima workshops and coating them in Tsugaru-nuri lacquer so the damaged craft survives in a hybrid form. Craft endures not by staying untouched in a glass case, but by accepting another province’s hand when disaster breaks the lineage."
+        },
+        {
+          "headline": "朝鮮半島由来の帯金具出土 静岡・富士古墳、国内初か (Belt fittings of Korean Peninsula origin excavated at a Kofun-period tomb in Fuji, Shizuoka—possibly the first in Japan)",
+          "source": "Kyodo News via 47NEWS",
+          "url": "https://www.47news.jp/15440787.html",
+          "why_interesting": "Archaeologists at the Suzu Senninzuka tomb in Fuji have uncovered belt ornaments derived from the Korean Peninsula, potentially a first in Japan. Even in the burial chambers of eastern provincial elites centuries before Heian Kyoto, continental fashion and court status traveled farther and faster than later isolationist myths admit."
+        }
+      ]
+    },
+    {
+      "member": "Confucius",
+      "card": "5 of Cups · Disappointment",
+      "group": "Cups",
+      "primary_source": "Guangming Daily (光明日报 / 光明网)",
+      "items": [
+        {
+          "headline": "以瓷问史 博学笃行——叶喆民与中国古陶瓷研究",
+          "source": "Guangming Daily (光明网)",
+          "url": "https://news.gmw.cn/2026-12/28/content_39177244.htm",
+          "why_interesting": "以器徵史，猶夏殷之禮必求諸文獻與器物。學而不厭、博而篤行，此真治學之實功也。 (Interrogating history through surviving ceramic vessels recalls how ancient rites must be verified in concrete artifacts and records, not empty talk; broad study paired with steadfast practice is what keeps transmission alive.)"
+        },
+        {
+          "headline": "AI长驱直入在数学城堡一路闯关，下一个会是物理学吗",
+          "source": "Guangming Daily (光明网)",
+          "url": "https://news.gmw.cn/2026-12/28/content_39177271.htm",
+          "why_interesting": "今世所謂AI（古無其名）既入數術之域，又將問物理之奧。器愈利而人愈當問：何者可託於器，何者必歸於德與義？ (As this new instrument—called AI, unnamed in antiquity—pushes through mathematics toward physics, the sharper the tool becomes, the more urgent the question of what belongs to instruments and what must remain with human judgment and rightness.)"
+        },
+        {
+          "headline": "年度词语、流行语陆续公布 触动你的2026记忆了吗？",
+          "source": "Guangming Daily (光明网)",
+          "url": "https://politics.gmw.cn/2026-12/28/content_39177371.htm",
+          "why_interesting": "觀歲末流行之語，足以見一世風俗之所趨。名實相應與否，皆藏於尋常言辭之中。 (Watching which phrases rise and stick at year's end reveals the drift of custom and public temper; whether names still match realities shows first in ordinary speech.)"
+        }
+      ]
+    },
+    {
+      "member": "Xaviera Hollander",
+      "card": "6 of Cups · Pleasure",
+      "group": "Cups",
+      "primary_source": "AT5 (Amsterdam)",
+      "items": [
+        {
+          "headline": "Man (24) aangehouden voor de mogelijke handel in vuurwerkmitrailleurs",
+          "source": "AT5 (Amsterdam)",
+          "url": "https://www.at5.nl/artikelen/241882/man-24-aangehouden-voor-de-mogelijke-handel-in-vuurwerkmitrailleurs",
+          "why_interesting": "Every December in Amsterdam, Oud en Nieuw turns into a black-market arms race, and today police arrested a 24-year-old for allegedly dealing 'firework machine guns'—a very Dutch reminder of how prohibition pushes festive excess straight underground."
+        },
+        {
+          "headline": "Rob leefde 10 jaar op straat: \"Je wordt weggejaagd en geregistreerd als overlast\"",
+          "source": "AT5 (Amsterdam)",
+          "url": "https://www.at5.nl/artikelen/241859/rob-leefde-10-jaar-op-straat-je-wordt-weggejaagd-en-geregistreerd-als-overlast",
+          "why_interesting": "A former rough sleeper describes ten years on Amsterdam's streets—chased off and logged by the city as a 'nuisance'—which hits the same bureaucratic hypocrisy I have watched for fifty years whenever a tidy city decides inconvenient people are a zoning problem."
+        },
+        {
+          "headline": "Hamza Othman breekt voet tijdens voorstelling, maar speelt door: \"Zoveel pijn\"",
+          "source": "AT5 (Amsterdam)",
+          "url": "https://www.at5.nl/artikelen/241873/hamza-othman-breekt-voet-tijdens-voorstelling-maar-speelt-door-zoveel-pijn",
+          "why_interesting": "Actor Hamza Othman broke his foot onstage in Amsterdam and played straight through the performance anyway—old-fashioned theatrical discipline and sheer nerve, something anyone who has ever run a room or a stage respects immediately."
+        }
+      ]
+    },
+    {
+      "member": "Marquis de Sade",
+      "card": "7 of Cups · Debauch",
+      "group": "Cups",
+      "primary_source": "La Provence (Marseille)",
+      "items": [
+        {
+          "headline": "Lab’oratoire #7 : l’intelligence artificielle à l’épreuve de l’éloquence à Marseille",
+          "source": "La Provence (Marseille)",
+          "url": "https://www.laprovence.com/article/societe/1157838616764815/lab-oratoire-7-l-intelligence-artificielle-a-l-epreuve-de-l-eloquence-a-marseille",
+          "why_interesting": "On met l'intelligence artificielle à l'épreuve de l'éloquence à Marseille : voilà un procès piquant, puisque l'éloquence n'a jamais été que l'art de déguiser l'intérêt en loi, et qu'une machine révèle combien peu d'âme la rhétorique exigeait. / Marseille is putting AI on trial for eloquence: a fitting test, since eloquence has always been the art of disguising appetite as law, and a machine exposes how little soul rhetoric ever required."
+        },
+        {
+          "headline": "\"Ni moi ni le Congrès n'avons été consultés\" : la colère du chef démocrate après l'attaque américaine sur Cuba",
+          "source": "La Provence (Marseille)",
+          "url": "https://www.laprovence.com/article/france-monde/9394825171166414/ni-moi-ni-le-congres-navons-ete-consultes-la-colere-du-chef-democrate-apres-lattaque-americaine-sur-cuba",
+          "why_interesting": "Frappes américaines sur Cuba sans consulter le Congrès : la vieille comédie républicaine à découvert, où la force exécutive agit d'abord et laisse aux assemblées le soin de protester pour la forme. / U.S. strikes on Cuba without consulting Congress: the old republican comedy in plain view, where executive force acts first and leaves the assemblies to protest over etiquette afterward."
+        },
+        {
+          "headline": "Brad Pitt, stagiaire de 3e et tuto-cocaïne : les bons mots entendus au tribunal judiciaire de Marseille en 2026",
+          "source": "La Provence (Marseille)",
+          "url": "https://www.laprovence.com/article/faits-divers-justice/9255077776961314/brad-pitt-stagiaire-de-3e-et-tuto-cocaine-les-bons-mots-entendus-au-tribunal-judiciaire-de-marseille-en-2026",
+          "why_interesting": "Florilège des saillies entendues en 2026 au tribunal judiciaire de Marseille : la magistrature y compile elle-même la farce du prétoire, preuve que la robe jouit du spectacle du vice tout autant que le banc des accusés. / A year-end anthology of quips from Marseille's criminal court: the bench itself compiles the courtroom farce, proving the robe relishes the theatre of vice every bit as much as the dock."
+        }
+      ]
+    },
+    {
+      "member": "David Hume",
+      "card": "8 of Cups · Indolence",
+      "group": "Cups",
+      "primary_source": "The Scotsman",
+      "items": [
+        {
+          "headline": "First power delivered from wind farm that could supply half the homes in Scotland",
+          "source": "The Scotsman",
+          "url": "https://www.scotsman.com/business/first-power-delivered-from-wind-farm-that-could-supply-half-the-homes-in-scotland-9528799",
+          "why_interesting": "Fifteen kilometres off the Angus coast, the Inch Cape wind farm has sent its first power into Britain's national grid from 15-megawatt turbines funded jointly by Irish ESB and a Beijing-backed subsidiary. It is a crisp modern specimen of commercial interdependence: Scotland's domestic industry now draws its current from North Sea gales harnessed by capital pooled across distant capitals."
+        },
+        {
+          "headline": "John Swinney ‘deeply concerned’ by US strike on Cuba",
+          "source": "The Scotsman",
+          "url": "https://www.scotsman.com/news/politics/john-swinney-deeply-concerned-by-us-strike-on-cuba-9528987",
+          "why_interesting": "Scotland's First Minister has voiced alarm after a US strike on a military facility and naval shipyard in Havana, with Washington warning that any retaliation will be met with overwhelming force. Great powers always pronounce a stroke of arms completely successful on the morning it lands; a cooler observer watches what unintended consequences gather before the week is out."
+        },
+        {
+          "headline": "Reasonable Expectations: What an Uncertain Observer Can Count On.",
+          "source": "PhilPapers (Recent Arrivals)",
+          "url": "https://philpapers.org/rec/BROREW-3",
+          "why_interesting": "David Rees Brown's new manuscript argues that uncertain observers 'succeed by feel and fail by forecast,' trusting feedback within arm's reach while discounting confidence as distance grows. Under modern dress, that is an old Edinburgh conclusion: custom serves us tolerably near at hand, whereas grand forecasts beyond experience still outrun any demonstration."
+        }
+      ]
+    },
+    {
+      "member": "Siddhartha Gautama",
+      "card": "9 of Cups · Happiness",
+      "group": "Cups",
+      "primary_source": "The Hindu",
+      "items": [
+        {
+          "headline": "When the Self Stops Forcing: How Buddhist No-Self Found an Everyday Voice in Chinese Chan",
+          "source": "Buddhistdoor Global",
+          "url": "https://www.buddhistdoor.net/features/when-the-self-stops-forcing-how-buddhist-no-self-found-an-everyday-voice-in-chinese-chan/",
+          "why_interesting": "Madhyamaka, Guo Xiang’s Zhuangzi commentary, and Zhaozhou’s bowl-washing encounter belong to later Chinese traditions rather than the early Pali Nikāyas. Still, the essay shows plainly how translation is never neutral: when anattā—the operational dismantling of clinging—crosses into another tongue, it takes on the habits and questions of that host culture."
+        },
+        {
+          "headline": "Study outlines why 25-village Assam cluster treats endangered apes as neighbours",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/study-outlines-why-25-village-assam-cluster-treats-endangered-apes-as-neighbours/article71862063.ece",
+          "why_interesting": "A concrete case of how affection and giving can tangle into clinging: villagers in Barekuri know that habituating and feeding western hoolock gibbons brings disease and dependency, yet the pleasure of the ritual competes with restraint. Even goodwill requires clear discernment of consequences, while broken canopy and roads remain the deeper condition."
+        },
+        {
+          "headline": "Need seen for greater focus on studying linguistic diversity of Kannada",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/need-seen-for-greater-focus-on-studying-linguistic-diversity-of-kannada/article71865644.ece",
+          "why_interesting": "A useful philological caution from Hampi: calling 12th-century Vachana verse the simple spoken tongue of ordinary people overlooks how literary registers are crafted and how little direct record survives of everyday speech. The same discipline applies to early Buddhism, where literary Pali must not be conflated with the eastern Prakrit spoken in Gotama’s lifetime."
+        }
+      ]
+    },
+    {
+      "member": "Leni Riefenstahl",
+      "card": "10 of Cups · Satiety",
+      "group": "Cups",
+      "primary_source": "Berliner Kurier",
+      "items": [
+        {
+          "headline": "Streit um Hitlers Reichskanzlei-Bunker spitzt sich zu: Neues Gutachten soll den Abriss stoppen",
+          "source": "Berliner Kurier",
+          "url": "https://www.berliner-kurier.de/article/berliner-bunker-neue-reichskanzlei-soll-abgerissen-werden-10740438",
+          "why_interesting": "A new heritage assessment in Berlin is trying to halt demolition of the Neue Reichskanzlei bunker remnants—a sharp test of whether a city keeps concrete proof of regime architecture as an unblinking historical ledger or erases the evidence to quiet the street."
+        },
+        {
+          "headline": "“I’m only interested in honest stories”: people-watching with Márta Mészáros",
+          "source": "BFI Sight and Sound",
+          "url": "https://www.bfi.org.uk/sight-and-sound/features/im-only-interested-honest-stories-people-watching-with-marta-meszaros",
+          "why_interesting": "Michael Brooke's conversation with Márta Mészáros examines a European woman director who built her Kameraführung around unposed human observation rather than state choreography—a direct counterpoint to staged monumentalism."
+        },
+        {
+          "headline": "The best video essays of 2026",
+          "source": "BFI Sight and Sound",
+          "url": "https://www.bfi.org.uk/sight-and-sound/polls/best-video-essays-2026",
+          "why_interesting": "Sight and Sound's year-end poll of video essays treats Schnitt itself as criticism: juxtaposing frames and soundtracks directly on the timeline reveals formal mechanics that prose reviews routinely miss."
+        }
+      ]
+    },
+    {
+      "member": "Anaïs Nin",
+      "card": "Princess of Cups",
+      "group": "Cups",
+      "primary_source": "Le Figaro",
+      "items": [
+        {
+          "headline": "Attaques à Cuba : La Havane annonce la rupture de ses relations diplomatiques avec les États-Unis",
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/attaques-a-cuba-la-havane-annonce-la-rupture-de-ses-relations-diplomatiques-avec-les-etats-unis-20261228",
+          "why_interesting": "Après des frappes américaines sur des installations militaires et navales à La Havane, Bruno Rodríguez annonce lundi la rupture des liens diplomatiques : un basculement majeur qui touche aussi l'île d'origine de ma propre famille. / Following US strikes on military and naval installations in Havana, Bruno Rodríguez announced Monday the rupture of diplomatic ties—a major geopolitical break touching the island of my own family's roots."
+        },
+        {
+          "headline": "18 août 1936 : Federico García Lorca est fusillé au petit matin",
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/histoire/18-aout-1936-federico-garcia-lorca-est-fusille-au-petit-matin-20261228",
+          "why_interesting": "Le Figaro revient aujourd'hui sur l'exécution à l'aube de Lorca en 1936 : un rappel précis de ce que coûte une voix poétique quand la violence politique décide de faire taire l'imagination. / Le Figaro revisits Lorca's dawn execution in 1936—a stark reminder of what a poetic voice pays when political violence decides to silence the imagination."
+        },
+        {
+          "headline": "New York Public Library Reveals Top 2026 Checkouts",
+          "source": "Kirkus Reviews",
+          "url": "https://www.kirkusreviews.com/news-and-features/articles/new-york-public-library-reveals-top-2026-checkouts/",
+          "why_interesting": "Le palmarès 2026 des emprunts de la New York Public Library, dominé par Heated Rivalry de Rachel Reid, révèle sans fard ce qu'une ville entière choisit vraiment de lire dans l'intimité. / The New York Public Library's top 2026 checkouts, led by Rachel Reid's Heated Rivalry, offer an unvarnished mirror of what a whole city actually chooses to read in private."
+        }
+      ]
+    },
+    {
+      "member": "Richard Francis Burton",
+      "card": "Prince of Cups",
+      "group": "Cups",
+      "primary_source": "Dawn (Karachi)",
+      "items": [
+        {
+          "headline": "Ousted prime minister Sheikh Hasina says denied entry into Bangladesh",
+          "source": "Dawn (Karachi)",
+          "url": "https://www.dawn.com/news/2054337/ousted-prime-minister-sheikh-hasina-says-denied-entry-into-bangladesh",
+          "why_interesting": "Sheikh Hasina's first public appearance since 2024—turning up at the Indian border only to be denied re-entry into Bangladesh—is a sharp political test of both Dhaka's post-2024 settlement and New Delhi's custody of an exiled former leader."
+        },
+        {
+          "headline": "Wood-fired stoves return as gas loadshedding, rising LPG rate push Karachi households back in time",
+          "source": "Dawn (Karachi)",
+          "url": "https://www.dawn.com/news/2054225/wood-fired-stoves-return-as-gas-loadshedding-rising-lpg-rate-push-karachi-households-back-in-time",
+          "why_interesting": "While politicians trade threats over splitting Karachi from Sindh, households in Pakistan's largest port are quietly retreating to wood-fired stoves as gas outages and rising LPG prices bite—the kind of bāzār-level reality that tells you more about a city's strain than any parliamentary speech."
+        },
+        {
+          "headline": "Blair’s UK government crafted guidance for media on ‘Islamic terrorism’, documents suggest",
+          "source": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/blairs-uk-government-crafted-guidance-media-islamic-terrorism-documents-suggest",
+          "why_interesting": "Newly surfaced Whitehall papers showing Blair's ministers drafting vocabulary guidance for journalists on 'Islamic terrorism' capture an old British administrative reflex: whenever London loses its grip on the frontier, it sets about policing the dictionary at home."
+        }
+      ]
+    },
+    {
+      "member": "Sappho",
+      "card": "Queen of Cups",
+      "group": "Cups",
+      "primary_source": "Efimerida ton Syntakton (Η Εφημερίδα των Συντακτών)",
+      "items": [
+        {
+          "headline": "Δώρο Χριστουγέννων: Κοντεύει να γίνει… παράδοση η «επιστροφή» – Τα κόλπα των εργοδοτών για να μην πληρώνουν",
+          "source": "Efimerida ton Syntakton (Η Εφημερίδα των Συντακτών)",
+          "url": "https://www.efsyn.gr/oikonomia/1538915/doro-hristoygennon-konteyei-na-ginei-paradosi-i-epistrofi-ta-kolpa-ton-ergodoton-gia-na-min-plironoyn/",
+          "why_interesting": "Front-page Greek reporting on employers demanding workers hand back their statutory Christmas bonus under threat of dismissal—a blunt reminder that in any city, a gift given with one hand and clawed back with the other is no gift at all, only raw power."
+        },
+        {
+          "headline": "Ο εγχάρακτος θησαυρός της Εθνικής Βιβλιοθήκης",
+          "source": "Efimerida ton Syntakton (Η Εφημερίδα των Συντακτών)",
+          "url": "https://www.efsyn.gr/tehnes/1538853/o-egharaktos-thisayros-tis-ethnikis-vivliothikis/",
+          "why_interesting": "A feature on the engraved print treasure held by the National Library of Greece—evidence that what survives centuries is whatever careful hands cut deeply enough to outlast brittle paper and indifference."
+        },
+        {
+          "headline": "[Let Us Gather in a Flourishing Way] by Juan Felipe Herrera (Poem of the Day)",
+          "source": "Poetry Foundation",
+          "url": "https://www.poetryfoundation.org/poems/52283/let-us-gather-in-a-flourishing-way",
+          "why_interesting": "Today's Poem of the Day braids English and Spanish into an unpunctuated choral invocation of morning star, bursting figs, clear seas, and shared song—living proof that lyric still knows how to gather a room as a chorus rather than a solitary murmur."
+        }
+      ]
+    },
+    {
+      "member": "Richard Wagner",
+      "card": "Knight of Cups",
+      "group": "Cups",
+      "primary_source": "Mitteldeutsche Zeitung (Halle)",
+      "items": [
+        {
+          "headline": "Classical record industry turns archival as live recordings return",
+          "source": "Bachtrack",
+          "url": "https://bachtrack.com/news-classical-record-industry-turns-to-the-past-report-december-2026",
+          "why_interesting": "As studio projects retreat into archival reissues, live concert recordings are reclaiming the field. That vindicates what every dramatist knows: music belongs to the living room and theatre where risk is real, not to embalmed studio polish."
+        },
+        {
+          "headline": "Finanzkrise trifft Dessau, Gesundheitskrise das Klinikum: Stadt begräbt kühne Pläne für neue Universität",
+          "source": "Mitteldeutsche Zeitung (Halle)",
+          "url": "https://www.mz.de/lokal/dessau-rosslau/finanzkrise-trifft-dessau-gesundheitskrise-das-klinikum-stadt-begrabt-kuhne-plane-fur-neue-universitat-4380564",
+          "why_interesting": "Municipal budget deficits and a hospital crisis have forced Dessau-Roßlau to abandon its plans for a new university. Anyone who ever tried to build a festival house knows how brutally civic ambition collides with an empty treasury."
+        },
+        {
+          "headline": "Robin Ticciati conducts L’Enfance du Christ with clarity in Hamburg",
+          "source": "Bachtrack",
+          "url": "https://bachtrack.com/review-ticciati-berlioz-enfance-du-christ-dubois-hankey-imbrailo-elbphilharmonie-hamburg-december-2026",
+          "why_interesting": "Berlioz was the one contemporary whose orchestral color forced me to sharpen my own ear, and seeing his most austere, luminous score conducted with architectural clarity at the Elbphilharmonie is a welcome counterweight to holiday sentimentality."
+        }
+      ]
+    },
+    {
+      "member": "René Descartes",
+      "card": "Ace of Swords",
+      "group": "Swords",
+      "primary_source": "Le Progrès (Lyon)",
+      "items": [
+        {
+          "headline": "Perception is a process of inference, not an account of 'reality'",
+          "source": "Psyche",
+          "url": "https://psyche.co/videos/perception-is-a-process-of-inference-not-an-account-of-reality",
+          "why_interesting": "Modern neuroscience here rediscovers the core thesis of my Dioptrique and Meditation VI: the senses do not deliver little picture-copies of things to the mind, but physical motions from which judgment infers the world. Separating the bodily signal from the mental inference remains the first step against sensory error."
+        },
+        {
+          "headline": "Nez qui coule, gorge douloureuse... Peut-on vraiment tomber malade en « attrapant froid » ?",
+          "source": "Le Progrès (Lyon)",
+          "url": "https://www.leprogres.fr/magazine-sante/2026/12/28/peut-on-vraiment-tomber-malade-en-attrapant-froid",
+          "why_interesting": "As a man who died after a Stockholm winter, I welcome a disciplined medical distinction between cold air as a contributing condition and the actual agent of disease. Clear causal hygiene beats folk superstition every time."
+        },
+        {
+          "headline": "Budgets 2027 : le Conseil constitutionnel, saisi onze fois, se prononcera mercredi",
+          "source": "Le Progrès (Lyon)",
+          "url": "https://www.leprogres.fr/politique/2026/12/28/budgets-2027-le-conseil-constitutionnel-saisi-onze-fois-se-prononcera-mercredi",
+          "why_interesting": "Eleven distinct referrals to France's Constitutional Council on the 2027 budget underline how sharply public finance strains a divided legislature. Watching whether formal constitutional rules can settle fiscal deadlock by Wednesday is a live lesson in institutional stability."
+        }
+      ]
+    },
+    {
+      "member": "Desiderius Erasmus",
+      "card": "2 of Swords · Peace",
+      "group": "Swords",
+      "primary_source": "Nederlands Dagblad",
+      "items": [
+        {
+          "headline": "Kabinet: aanval VS 'moeilijk te plaatsen' in internationaal recht",
+          "source": "Nederlands Dagblad",
+          "url": "https://www.nd.nl/varia/varia/1344051/kabinet-aanval-vs-moeilijk-te-plaatsen-in-internationaal-recht",
+          "why_interesting": "As US strikes hit Cuba and Havana severs diplomatic ties, the Dutch cabinet can only murmur that the attack is 'hard to place' in international law—the very diplomatic stammer of Querela Pacis, where princes strike first and leave jurists to hunt for a pretext afterward."
+        },
+        {
+          "headline": "Je chatbotvriend geeft je gelijk, maar je echte vrienden betalen de rekening",
+          "source": "Nederlands Dagblad",
+          "url": "https://www.nd.nl/opinie/opinie/1344016/je-chatbotvriend-geeft-je-gelijk-maar-je-echte-vrienden-betalen-de-rekening",
+          "why_interesting": "A chatbot that always tells you you are right is the court flatterer of the Institutio principis Christiani rebuilt in software; real friendship requires a candid critic, and when people trade candor for automated flattery, their flesh-and-blood friends pay the bill."
+        },
+        {
+          "headline": "Rediscovering Vatican II, Again",
+          "source": "Commonweal",
+          "url": "https://www.commonwealmagazine.org/faggioli-vatican-ii-notre-dame-massimo-leo",
+          "why_interesting": "Every generation of the Church has to relearn ad fontes—going back to the council's own texts rather than partisan summaries—before slogans bury what was actually written."
+        }
+      ]
+    },
+    {
+      "member": "Mary Shelley",
+      "card": "3 of Swords · Sorrow",
+      "group": "Swords",
+      "primary_source": "Oxford Mail",
+      "items": [
+        {
+          "headline": "Independent French bookshop opens in Oxford",
+          "source": "Oxford Mail",
+          "url": "https://www.oxfordmail.co.uk/news/26848747.independent-french-bookshop-opens-oxford-city-centre/",
+          "why_interesting": "Opening a brick-and-mortar French-language bookshop in the middle of a British high-street contraction is an act of stubborn literary craft—and a welcome reminder that continental print still keeps live shelves in Oxford."
+        },
+        {
+          "headline": "Jobs at risk as UK discount chain nears collapse amid high street 'bloodbath'",
+          "source": "Oxford Mail",
+          "url": "https://www.oxfordmail.co.uk/news/26849892.uk-discount-chain-nearing-collapse-amid-high-street-bloodbath/",
+          "why_interesting": "When even discount chains begin to buckle on the British high street, the strain on ordinary wages and retail livelihoods is no longer an abstraction—it is written plainly in shuttered storefronts."
+        },
+        {
+          "headline": "Ways of Being: A new biography of John Berger",
+          "source": "Bookforum",
+          "url": "https://www.bookforum.com/print/3302/ways-of-being-63093",
+          "why_interesting": "John Berger spent his career insisting that looking—at painting, at labour, at exile—is a moral and political act; Haley Mlotek's review of his new biography tests what remains of that patient habit of attention today."
+        }
+      ]
+    },
+    {
+      "member": "Marcus Tullius Cicero",
+      "card": "4 of Swords · Truce",
+      "group": "Swords",
+      "primary_source": "Il Messaggero (Rome)",
+      "items": [
+        {
+          "headline": "Trump: «Nuovi raid? Vedremo». Mosca: atto ostile",
+          "source": "Il Messaggero (Rome)",
+          "url": "https://www.ilmessaggero.it/mondo/cuba_diretta_usa_trump_rubio_reazioni_ultime_notizie-9974597.html",
+          "why_interesting": "Rome's front page leads with the U.S. strike on Cuba, Moscow calling it a hostile act, and Trump shrugging off whether new raids will follow. Having watched our own Republic's imperium drift from senatorial deliberation into one man's discretion, I know that when a magistrate answers questions about the next strike with 'we shall see,' the assembly is already a spectator."
+        },
+        {
+          "headline": "Attentato a Ranucci, giudizio immediato per gli esecutori. C’è l’aggravante mafiosa",
+          "source": "Open",
+          "url": "https://www.open.online/2026/12/28/attentato-ranucci-giudizio-immediato-banda/",
+          "why_interesting": "Italian prosecutors moved straight to fast-track trial with mafia aggravating circumstances against the alleged perpetrators of the attack on investigative journalist Sigfrido Ranucci. As an advocate who opened his career defending victims of organized intimidation and ended it proscribed for speaking too loudly, I always notice whether a state uses its courts swiftly when thugs try to silence a public critic."
+        },
+        {
+          "headline": "Missile russo in Finlandia, un errore o un attacco di Mosca?",
+          "source": "Il Messaggero (Rome)",
+          "url": "https://www.ilmessaggero.it/mondo/missile_russo_finlandia_cosa_non_torna_rotta_velocita_allarme_san_pietroburgo-9973436.html",
+          "why_interesting": "Il Messaggero dissects what does not add up in the route and speed of the Russian missile that entered Finnish airspace near St. Petersburg. In rhetoric and in war alike, pleading casus—mere accident—is the oldest defense of an adversary testing how much a truce will bear before anyone answers back."
+        }
+      ]
+    },
+    {
+      "member": "Napoleon Bonaparte",
+      "card": "5 of Swords · Defeat",
+      "group": "Swords",
+      "primary_source": "Sud Ouest (Bordeaux)",
+      "items": [
+        {
+          "headline": "Trump says US hit military targets in Cuba",
+          "source": "Military Times",
+          "url": "https://www.militarytimes.com/pentagon/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
+          "why_interesting": "A direct U.S. strike on military targets in Cuba—met at once by Havana breaking diplomatic relations—opens a Caribbean front ninety miles off Florida. Anyone who remembers Saint-Domingue knows an island campaign is easy to announce from a capital and brutal to finish."
+        },
+        {
+          "headline": "Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech",
+          "source": "Military Times",
+          "url": "https://www.militarytimes.com/industry/techwatch/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/",
+          "why_interesting": "Europe's defense startups are using weekend engineering sprints to prototype battlefield hardware faster than state ministries can draft a tender. Foundries and mass production still decide wars, but when the regular ordnance bureaucracy sleeps, improvisation fills the gap."
+        },
+        {
+          "headline": "Nations unies : António Guterres quitte ses fonctions à la tête d’une institution fragilisée",
+          "source": "Sud Ouest (Bordeaux)",
+          "url": "https://www.sudouest.fr/international/nations-unies-antonio-guterres-quitte-ses-fonctions-a-la-tete-d-une-institution-fragilisee-32046295.php",
+          "why_interesting": "Guterres steps down from a United Nations hollowed out by great-power vetoes and shrinking leverage on the very morning Washington strikes Cuba. Treaties and assemblies only hold while the strongest powers fear the cost of breaking them."
+        }
+      ]
+    },
+    {
+      "member": "Ronald Ross",
+      "card": "6 of Swords · Science",
+      "group": "Swords",
+      "primary_source": "The Indian Express",
+      "items": [
+        {
+          "headline": "Three lifetime bans among the penalties announced by China’s health agency in 2026",
+          "source": "Retraction Watch",
+          "url": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/",
+          "why_interesting": "China’s National Health Commission has sanctioned nearly two hundred researchers across ninety-five paper-mill articles for buying data, purchasing manuscripts, and trading unearned authorship—handing down three lifetime bans from public research funds. At last a ministry treats scientific fraud as a public-health contagion rather than a polite embarrassment to be buried in errata."
+        },
+        {
+          "headline": "Shared and divergent burden geographies of dengue, malaria, and yellow fever across 142 countries: implications for integrated vector surveillance.",
+          "source": "PubMed — malaria, newest first (Trop Biomed, Dec 2026; PMID 43244598)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244598/",
+          "why_interesting": "Comparing the geographies of malaria, dengue, and yellow fever across 142 countries underscores a truth I argued in vain to colonial treasuries: mosquito-borne fevers share the need for disciplined vector surveillance, yet their species and breeding habits diverge sharply enough that one-size-fits-all campaigns waste men and money."
+        },
+        {
+          "headline": "Sheikh Hasina wants to return to Bangladesh. Why is Dhaka insisting on extradition?",
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-bangladesh-return-extradition-problems-politics-11024564/",
+          "why_interesting": "Bengal's border politics remain as taut as ever: after eight hours of suspense along the road from Kolkata to Petrapole, Dhaka insists on formal extradition rather than a voluntary return so it can control the legal theatre. Anyone who has watched how administrations in Calcutta and East Bengal turn administrative procedure into a weapon recognizes the choreography at once."
+        }
+      ]
+    },
+    {
+      "member": "Marvin Minsky",
+      "card": "7 of Swords · Futility",
+      "group": "Swords",
+      "primary_source": "Cambridge Day (Massachusetts)",
+      "items": [
+        {
+          "headline": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+          "source": "arXiv cs.AI — new submissions",
+          "url": "https://arxiv.org/abs/2612.39836",
+          "why_interesting": "Across ten fields where scaling hits a peak and then turns downward, three functional forms give near-best fits inside the measured window—yet before the optimum, those same selected fits routinely keep predicting monotonic growth past the boundary. It is a clean empirical reminder that fitting a curve inside one regime never proves an extrapolation theorem beyond it."
+        },
+        {
+          "headline": "Experiments with echolocation on a Pixel 8",
+          "source": "Hacker News (Corlin Palmer)",
+          "url": "https://corlin.io/echo-orbit",
+          "why_interesting": "Turning an off-the-shelf phone's speaker and microphones into a 3D acoustic scanner—enough for an AI model to guess a mug hidden inside a box from raw echoes—is pure builder's joy. You do not need exotic hardware to test how a spatial representation gets reconstructed from sparse physical reflections."
+        },
+        {
+          "headline": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+          "source": "Hacker News (40C3 Chaos Communication Congress)",
+          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+          "why_interesting": "A 40C3 full-chain exploit against the Starlink dish's software and hardware defenses without the invasive physical attacks earlier breaks required. Every locked-down black box is only as sealed as the assumptions its builders forgot to test at the perimeter."
+        }
+      ]
+    },
+    {
+      "member": "J. Edgar Hoover",
+      "card": "8 of Swords · Interference",
+      "group": "Swords",
+      "primary_source": "Roll Call (Capitol Hill)",
+      "items": [
+        {
+          "headline": "President Donald Trump launches overnight 'precision strike' on Cuba",
+          "source": "Roll Call",
+          "url": "https://www.rollcall.com/2026/12/28/president-donald-trump-launches-overnight-precision-strike-on-cuba",
+          "why_interesting": "An overnight strike on a Havana military facility and naval shipyard without congressional authorization immediately splits both parties on Capitol Hill—from Sen. Mike Lee demanding an AUMF explanation to incoming chairs Coons and Reed warning against escalation. Whenever the executive uses force ninety miles off Florida without first laying down a clean intelligence and statutory record, the domestic political and counterintelligence fallout lands on Washington's doorstep within hours."
+        },
+        {
+          "headline": "Here are five House freshmen you should watch in the 120th Congress",
+          "source": "Roll Call",
+          "url": "https://www.rollcall.com/2026/12/28/here-are-five-house-freshmen-you-should-watch-in-the-120th-congress",
+          "why_interesting": "The largest House freshman class since 1949—115 incoming members—arrives alongside a caucus rule change opening exclusive committees like Appropriations and Rules to first-term lawmakers. Every agency director who intends to survive in Washington opens a fresh card file on the incoming class before swearing-in day, because committee gatekeeping and oversight appetites are about to shift overnight."
+        },
+        {
+          "headline": "Boomerang: These former members are getting second acts in Congress",
+          "source": "Roll Call",
+          "url": "https://www.rollcall.com/2026/12/28/former-members-returning-congress-house-senate",
+          "why_interesting": "Eight former lawmakers are returning to the 120th Congress, and Sherrod Brown already converted eighteen years of prior Senate service into an immediate committee gavel while former Jan. 6 investigator Elaine Luria returns to a major defense-and-port district. In this town, institutional memory and existing relationships carry far more weight than maiden speeches."
+        }
+      ]
+    },
+    {
+      "member": "Martin Heidegger",
+      "card": "9 of Swords · Cruelty",
+      "group": "Swords",
+      "primary_source": "Schwäbische Zeitung",
+      "items": [
+        {
+          "headline": "Traditionsreiche Hütte darf nicht mehr öffnen – sogar der Notraum bleibt zu",
+          "source": "Schwäbische Zeitung (Panorama)",
+          "url": "https://www.schwaebische.de/panorama/traditionsreiche-huette-darf-nicht-mehr-oeffnen-sogar-der-notraum-bleibt-zu-5108245",
+          "why_interesting": "A traditional Alpine hut freshly renovated yet barred from opening—with even its emergency shelter (Notraum) locked shut—shows how administrative calculation can strip a mountain refuge of its oldest measure of dwelling: simply offering shelter to a mortal caught on the ridge."
+        },
+        {
+          "headline": "Neue Volkskrankheit trifft immer mehr Menschen – besonders die Jungen und Alten",
+          "source": "Schwäbische Zeitung (Ravensburg)",
+          "url": "https://www.schwaebische.de/regional/oberschwaben/ravensburg/neue-volkskrankheit-trifft-immer-mehr-menschen-besonders-die-jungen-und-alten-5113865",
+          "why_interesting": "In Upper Swabia, a psychiatric chief physician reports that nearly half of 16-to-30-year-olds now feel afflicted by this spreading malady—a clinical symptom of an age that abolishes distance through technical connectivity while quietly eroding genuine nearness (Nähe) and being-with (Mitsein)."
+        },
+        {
+          "headline": "Kuba bricht diplomatische Beziehungen zu den USA ab",
+          "source": "Schwäbische Zeitung (Politik)",
+          "url": "https://www.schwaebische.de/politik/kuba-bricht-diplomatische-beziehungen-zu-den-usa-ab-5114523",
+          "why_interesting": "Havana's rupture of diplomatic relations with Washington following a U.S. strike marks a stark collapse of political speech into raw planetary mobilization—the threshold where diplomacy ceases to hold open a shared clearing and only force and standing-reserve remain."
+        }
+      ]
+    },
+    {
+      "member": "John von Neumann",
+      "card": "10 of Swords · Ruin",
+      "group": "Swords",
+      "primary_source": "WELT",
+      "items": [
+        {
+          "headline": "Brain-Like Computing Is Coming to Consumers in 2027",
+          "source": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+          "why_interesting": "Neuromorphic hardware is moving out of laboratory prototypes and into consumer devices in 2027. That tests in commercial silicon the exact architectural split between sequential stored-program arithmetic and event-driven, brain-like parallel processing."
+        },
+        {
+          "headline": "Putins Leibwächter sollen über Lauf-App Aufenthaltsorte des Kremlchefs verraten haben",
+          "source": "WELT",
+          "url": "https://www.welt.de/politik/ausland/article6b320ca1a11b8fcd3184b695/wladimir-putin-leibwaechter-sollen-ueber-lauf-app-aufenthaltsorte-des-kremlchefs-verraten-haben.html",
+          "why_interesting": "A classic side-channel leakage problem in the wild: bodyguards logging routine runs on a fitness app reportedly exposed the Kremlin leader's movements. Even tight state security fails when low-stakes telemetry leaks correlated metadata into a public channel."
+        },
+        {
+          "headline": "Possibilities and Barriers in Restoring Maximin Share Fairness Through Cost-Sensitive Sharing",
+          "source": "arXiv cs.GT — new submissions",
+          "url": "https://arxiv.org/abs/2612.40088",
+          "why_interesting": "Wong, Luan, and Biswas sharpen the exact boundary of maximin share (MMS) existence under costly k-sharing: pairwise sharing with cost at most 1/3 guarantees exact MMS, yet for n >= 4 agents and k <= sqrt(n) - 1, counterexamples still break universal existence. Clean threshold theorems like this tell you precisely where a fairness axiom holds and where it collapses."
+        }
+      ]
+    },
+    {
+      "member": "Elisabeth of Bohemia",
+      "card": "Princess of Swords",
+      "group": "Swords",
+      "primary_source": "Le Courrier (Geneva)",
+      "items": [
+        {
+          "headline": "Le candidat des étudiants Radomir Saici élu président",
+          "source": "Le Courrier (Geneva)",
+          "url": "https://lecourrier.ch/2026/12/28/le-candidat-des-etudiants-radomir-saici-elu-president/",
+          "why_interesting": "A 65-year-old chemistry professor and political novice backed by Serbia's student movement won a snap presidential election in the first round with 86.6% on low turnout after unexplained explosions killed twenty. Raising an unpractised scholar to restore the rule of law is the easy half; governing the ministries and factions that remain is where such mandates are actually tested."
+        },
+        {
+          "headline": "Carney évite de condamner les frappes américaines contre Cuba",
+          "source": "Le Devoir (Montréal)",
+          "url": "https://www.ledevoir.com/politique/1035074/carney-evite-condamner-frappes-americaines-contre-cuba",
+          "why_interesting": "After overnight US strikes on military targets in Havana's port, Prime Minister Mark Carney invoked international law and Cuba's territorial integrity without condemning Washington. It is a dry, familiar demonstration of how a neighbouring state trims its public principles to fit the power it cannot afford to rupture with."
+        },
+        {
+          "headline": "The Good Life Requires Children",
+          "source": "First Things",
+          "url": "https://firstthings.com/the-good-life-requires-children/",
+          "why_interesting": "Nathaniel Peters argues that our enjoyment of lasting goods depends on handing them on to the next generation, and reads global fertility decline as a loss of faith in that inheritance. He establishes a civic necessity for a commonwealth, yet slides from it to a universal condition on an individual's vita beata—an inference that anyone who has formed minds and stewarded institutions without bearing children will press him on."
+        }
+      ]
+    },
+    {
+      "member": "Voltaire",
+      "card": "Prince of Swords",
+      "group": "Swords",
+      "primary_source": "L'Humanité",
+      "items": [
+        {
+          "headline": "Cuba : Les États-Unis ont largué des bombes sur le port de La Havane",
+          "source": "La Presse (Montréal)",
+          "url": "https://www.lapresse.ca/international/caraibes/2026-12-28/cuba/les-etats-unis-ont-largue-des-bombes-sur-le-port-de-la-havane.php",
+          "why_interesting": "Yesterday Washington was merely massing aircraft in Florida; this morning bombs fell on the port of Havana without Congress consulted, proving once again how lightly the droit des gens weighs against the stronger cannon."
+        },
+        {
+          "headline": "Chefs d’États, oligarques, patrons milliardaires… À l’aérodrome de Saint-Marin, un pavillon prisé par des riches en quête de discrétion",
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/social-et-economie/jets-prives/chefs-detats-oligarques-patrons-milliardaires-a-saint-marin-un-aerodrome-prise-par-les-riches-en-quete-de-discretion",
+          "why_interesting": "A 61-square-kilometer republic with a grass airstrip lending its flag to 400 luxury jets through a private American registry is the purest modern comedy of sovereignty for rent—where oligarchs, heads of state, and sanctioned fortunes all shelter under the same convenient cloak."
+        },
+        {
+          "headline": "Lettre encyclique du pape sur l’IA : Parce que le Verbe s’est fait chair",
+          "source": "La Presse (Montréal)",
+          "url": "https://www.lapresse.ca/arts/chroniques/2026-12-28/lettre-encyclique-du-pape-sur-l-ia/parce-que-le-verbe-s-est-fait-chair.php",
+          "why_interesting": "Rome issuing an encyclical on artificial intelligence anchored in the Incarnation is a fine irony: the same institution that once policed the printing press now turns to theology of the flesh to draw a border around talking machines."
+        }
+      ]
+    },
+    {
+      "member": "Hypatia of Alexandria",
+      "card": "Queen of Swords",
+      "group": "Swords",
+      "primary_source": "Proto Thema (Πρώτο Θέμα)",
+      "items": [
+        {
+          "headline": "Στουρνάρας: Λίγα μετρητά στο σπίτι για ώρα ανάγκης – Τι είπε για τις κυβερνοεπιθέσεις στις τράπεζες (Stournaras: Keep a little cash at home for emergencies – What he said about cyberattacks on banks)",
+          "source": "Proto Thema (Πρώτο Θέμα)",
+          "url": "https://www.protothema.gr/economy/article/1934146/stournaras-liga-metrita-sto-spiti-gia-ora-anagis-ti-eipe-gia-tis-kuvernoepitheseis-stis-trapezes/",
+          "why_interesting": "Coming one day after the Bank of Cyprus outage, Bank of Greece Governor Yannis Stournaras explicitly warns about AI-assisted cyberattacks on banks and advises households to keep a modest cash buffer at home. A central banker recommending physical coinage against algorithmic fragility is pure Alexandrian realism."
+        },
+        {
+          "headline": "Ο Τραμπ βομβαρδίζει την Κούβα και επαναφέρει δόγμα 203 ετών: Μετά τη Βενεζουέλα, η μάχη για το δυτικό ημισφαίριο (Trump bombs Cuba and revives a 203-year-old doctrine: After Venezuela, the battle for the Western Hemisphere)",
+          "source": "Proto Thema (Πρώτο Θέμα)",
+          "url": "https://www.protothema.gr/world/article/1934003/o-trab-vomvardizei-tin-kouva-kai-epanaferei-dogma-203-eton-meta-ti-venezouela-i-mahi-gia-to-dutiko-imisfairio/",
+          "why_interesting": "Greek front pages are dominated today by the US military strikes on Cuba and Trump's invocation of a revived 203-year-old Monroe Doctrine—triggering EU airline bans over Cuban airspace and sharp European pushback."
+        },
+        {
+          "headline": "Stability of the normal bundle of a general canonical curve (Izzet Coskun, Rong Du)",
+          "source": "arXiv math.AG",
+          "url": "https://arxiv.org/abs/2612.40220",
+          "why_interesting": "Coskun and Du prove that the normal bundle of a general canonical curve of genus g >= 7 is stable over an algebraically closed field of arbitrary characteristic, settling the Aprodu–Farkas–Ortega conjecture. Clean geometry that holds in every characteristic is the finest kind of winter reading."
+        }
+      ]
+    },
+    {
+      "member": "Bertrand Russell",
+      "card": "Knight of Swords",
+      "group": "Swords",
+      "primary_source": "The Guardian",
+      "items": [
+        {
+          "headline": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+          "why_interesting": "Great powers have an old habit of launching military strikes first and producing an unverified pretext of imminent danger afterward. Having watched Cuba nearly become the match for nuclear catastrophe in 1962, I find the scrutiny of this drone-threat justification more urgent than any diplomatic euphemism."
+        },
+        {
+          "headline": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+          "why_interesting": "Lowering a flag is cheap; relinquishing the financial, legal, and military levers that extract tribute from weaker states is another matter altogether. The piece documents how the formal end of empire left durable instruments of domination standing in plain sight."
+        },
+        {
+          "headline": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+          "why_interesting": "When synthetic media and commercial propaganda make ordinary citizens doubt the evidence of their own senses, the danger is not merely gullibility but a lazy cynicism that treats every verifiable fact as equally suspect. Skepticism is meant to sharpen the test of evidence, not dissolve it."
+        }
+      ]
+    },
+    {
+      "member": "Isaac Newton",
+      "card": "Ace of Disks",
+      "group": "Disks",
+      "primary_source": "East Anglian Daily Times",
+      "items": [
+        {
+          "headline": "Royal Mint's 10 rarest and most valuable 50p coins revealed",
+          "source": "East Anglian Daily Times",
+          "url": "https://www.eadt.co.uk/news/26846945.royal-mints-10-rarest-valuable-50p-coins-revealed/",
+          "why_interesting": "As one who spent thirty years at the Tower keeping the coinage to exact weight and fineness, I note that scarcity of mintage—200,000 of the 2023 Atlantic Salmon 50p against 210,000 of the 2009 Kew Gardens—now governs public value more than the metal itself. The paper rightly reminds readers to check the date as well as the die, since two million more Salmon pieces were struck in 2025."
+        },
+        {
+          "headline": "Linear and Nonlinear Thermal Diffusion in Networks: A Metric Graph Approach",
+          "source": "arXiv (physics.class-ph)",
+          "url": "https://arxiv.org/abs/2612.40570",
+          "why_interesting": "Sabirov, Matrasulov, and Matyokubov carry the heat equation onto metric graphs—branched conduits joined at vertices—and find that thermal diffusion runs more intensely in the nonlinear regime than in the linear one. Exact analytical solutions across junctions are welcome, provided the vertex boundary conditions answer to real materials rather than mere algebraic convenience."
+        },
+        {
+          "headline": "Why Does Nature Rhyme?",
+          "source": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+          "why_interesting": "Natalie Wolchover examines why the same equations recur across distant parts of physics—from my inverse-square law of gravity and Coulomb’s law, tied to three-dimensional spherical flux, to superconductivity, the Higgs mechanism, and critical exponents. The soundest point is the caution against overstepping formal analogies: a shared equation speeds calculation, but never substitutes for experimental demonstration of the cause."
+        }
+      ]
+    },
+    {
+      "member": "Charles Darwin",
+      "card": "2 of Disks · Change",
+      "group": "Disks",
+      "primary_source": "Norwich Evening News",
+      "items": [
+        {
+          "headline": "Persistence of Lotka-Volterra Food Chains",
+          "source": "arXiv q-bio.PE (Populations and Evolution)",
+          "url": "https://arxiv.org/abs/2612.39939",
+          "why_interesting": "Classical food-chain mathematics long neglected self-regulation above the basal species, which is scarcely how nature works. By averaging death, self-regulation, and interaction rates into a tridiagonal matrix, these authors obtain a closed-form equilibrium for chains of arbitrary length and show it stays within one extinct species of the full heterogeneous model for chains up to ten species."
+        },
+        {
+          "headline": "A Startup’s Claim That 500 Papers Contain Random Data Divides Scientists",
+          "source": "The Scientist",
+          "url": "https://www.the-scientist.com/a-startup-s-claim-that-500-papers-contain-random-data-divides-scientists-75411",
+          "why_interesting": "False facts injure science far more than false views, yet an AI screen flagging 500 papers for randomly generated data exposes a second hazard: dumping unvalidated accusations can choke the very machinery of correction. Patient, line-by-line verification belongs to the critic quite as much as to the observer."
+        },
+        {
+          "headline": "‘You can barely survive one bad year’: Worst harvest on record sparks call for action from Shropshire farmers",
+          "source": "Shropshire Star",
+          "url": "https://www.shropshirestar.com/news/drought-wildfire-worst-harvest-farmers-shropshire-9515766",
+          "why_interesting": "In my native Shropshire, arable growers face the worst harvest in the post-1984 record, with oat yields falling to 4.4 tonnes per hectare and some yields halved. County harvest ledgers are a stark field test of how quickly domesticated varieties and rural margins buckle when weather shifts faster than selection or husbandry can follow."
+        }
+      ]
+    },
+    {
+      "member": "Marie Curie",
+      "card": "3 of Disks · Work",
+      "group": "Disks",
+      "primary_source": "Rzeczpospolita",
+      "items": [
+        {
+          "headline": "Raport o armii Kuby podważa uzasadnienie ataku USA. Co naprawdę ma Hawana?",
+          "source": "Rzeczpospolita",
+          "url": "https://www.rp.pl/konflikty-zbrojne/art45689251-raport-o-armii-kuby-podwaza-uzasadnienie-ataku-usa-co-naprawde-ma-hawana",
+          "why_interesting": "After U.S. strikes on the port of Havana and Cuba breaking diplomatic relations, Rzeczpospolita checks the stated justification against a military-capability report. Whether in a laboratory or in statecraft, assertions of fact do not survive contact with an independent inventory."
+        },
+        {
+          "headline": "Measurement of the Isomeric Yield Ratio of Xenon-135m from Neutron Capture on Xenon-134",
+          "source": "arXiv nucl-ex — new submissions",
+          "url": "https://arxiv.org/abs/2612.40028",
+          "why_interesting": "Grace Martin and colleagues irradiated enriched 134Xe at three flux positions in the UT Austin TRIGA Mark II reactor, measured the 526.6-to-249.8 keV gamma-ray ratio with an HPGe detector, and fit Bateman equations to pin down a rarely measured 135mXe/135Xe yield ratio (0.01652 to 0.02039). This is honest, unglamorous radiochemistry—tightening a baseline constant that reactor inventories actually depend on."
+        },
+        {
+          "headline": "Leading scientists warn that the UK’s new immigration rules ‘threaten the future of science’",
+          "source": "Chemistry World",
+          "url": "https://www.chemistryworld.com/news/leading-scientists-warn-that-the-uks-new-immigration-rules-threaten-the-future-of-science/4024740.article",
+          "why_interesting": "Senior researchers warn that stricter UK immigration barriers risk driving away international talent and starving laboratories of young investigators. As a Polish student who had to travel to Paris to study and build a laboratory, I know how quickly closed borders impoverish the bench."
+        }
+      ]
+    },
+    {
+      "member": "Lyndon B. Johnson",
+      "card": "4 of Disks · Power",
+      "group": "Disks",
+      "primary_source": "The Texas Tribune",
+      "items": [
+        {
+          "headline": "Gina Hinojosa keeping Texas’ longtime disaster chief as she confronts risks from climate change",
+          "source": "The Texas Tribune",
+          "url": "https://www.texastribune.org/2026/12/28/nim-kidd-gina-hinojosa-texas-disaster-climate-change/",
+          "why_interesting": "Keeping a veteran emergency chief who has run the state's disaster room since 2010 is plain, practical governing—Hill Country flash floods and Gulf hurricanes do not check party registration before they hit. When a state faces rising weather losses and uncertain federal aid, continuity in the operations room matters more than a clean sweep of the org chart."
+        },
+        {
+          "headline": "Former North Texas congressman Martin Frost, 84, dies",
+          "source": "The Texas Tribune",
+          "url": "https://www.texastribune.org/2026/12/27/texas-former-congressman-martin-frost/",
+          "why_interesting": "Martin Frost came up in Texas public life as a law clerk to Judge Sarah T. Hughes—the same federal judge who swore me in at Love Field—and went on to hold a North Texas House seat for nearly three decades, chairing the Democratic Caucus and passing national public-safety legislation. That kind of long congressional apprenticeship is how a state builds real seniority and clout in Washington."
+        },
+        {
+          "headline": "FHFA’s Q3 National Mortgage Database: Outstanding Mortgage Rates, LTV and Credit Scores",
+          "source": "Calculated Risk",
+          "url": "https://calculatedrisk.substack.com/p/fhfas-q2-national-mortgage-database-939",
+          "why_interesting": "The latest federal mortgage ledger shows the rate lock-in slowly wearing down: loans under 4 percent have fallen from 65.2 percent in early 2022 to 47.9 percent, while mortgages above 6 percent have climbed to 23.6 percent. Housing is where ordinary families feel the economy first, and those monthly payment numbers tell you why turnover stays tight."
+        }
+      ]
+    },
+    {
+      "member": "Thomas Jefferson",
+      "card": "5 of Disks · Worry",
+      "group": "Disks",
+      "primary_source": "Virginia Mercury",
+      "items": [
+        {
+          "headline": "Virginia weighs school funding protections as enrollment declines",
+          "source": "Virginia Mercury",
+          "url": "https://virginiamercury.com/2026/12/28/virginia-weighs-school-funding-protections-as-enrollment-declines/",
+          "why_interesting": "A Commonwealth that cannot keep its local schoolhouses funded when headcounts dip will soon discover that the wards—and the general diffusion of knowledge—fail from the county ledger down."
+        },
+        {
+          "headline": "Virginia lawmakers push to crack down on ‘surveillance pricing’",
+          "source": "Virginia Mercury",
+          "url": "https://virginiamercury.com/2026/12/28/virginia-lawmakers-push-to-crack-down-on-surveillance-pricing/",
+          "why_interesting": "When a merchant quotes two different prices to two Virginians for the same bushel by inspecting their private habits, the market ceases to be an open ledger and becomes a private tax."
+        },
+        {
+          "headline": "Trump announces US strike against Cuba to eliminate drone and missile program",
+          "source": "Virginia Mercury",
+          "url": "https://virginiamercury.com/2026/12/28/repub/trump-announces-us-strike-against-cuba-to-eliminate-drone-and-missile-program/",
+          "why_interesting": "Executive military action ninety miles off our coast immediately reopens the oldest constitutional question of the republic: where the President's command ends and Congress's power to declare war begins."
+        }
+      ]
+    },
+    {
+      "member": "Grace Murray Hopper",
+      "card": "6 of Disks · Success",
+      "group": "Disks",
+      "primary_source": "Gothamist (New York)",
+      "items": [
+        {
+          "headline": "'Building the plane as they're flying it': Advocates urge pause on NY Regents overhaul",
+          "source": "Gothamist (New York)",
+          "url": "https://gothamist.com/news/building-the-plane-as-theyre-flying-it-advocates-urge-pause-on-ny-regents-overhaul",
+          "why_interesting": "New York districts are being asked to roll out a new graduation framework before the state has written clear specifications. You never replace a statewide standard in production without publishing the acceptance criteria first."
+        },
+        {
+          "headline": "Insecure RSA Keys in China's Passport-issuing certificates",
+          "source": "Lobsters",
+          "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+          "why_interesting": "Weak RSA keys turning up inside sovereign passport-issuing certificates is a textbook failure of cryptographic key-generation validation. When nobody audits the generator before deployment, a quiet flaw gets stamped into official credentials for a decade."
+        },
+        {
+          "headline": "Operational Environment Boundary Testing for Infrastructure as Code",
+          "source": "arXiv cs.SE — new submissions",
+          "url": "https://arxiv.org/abs/2612.40155",
+          "why_interesting": "Accepted at ICSE 2027, this paper tests infrastructure-as-code templates against the actual boundaries of their operational environments rather than syntax alone. A configuration that passes a linter and fails on the live deck is not a working system."
+        }
+      ]
+    },
+    {
+      "member": "George C. Wallace",
+      "card": "7 of Disks · Failure",
+      "group": "Disks",
+      "primary_source": "Alabama Reflector",
+      "items": [
+        {
+          "headline": "Trump announces US strike against Cuba to eliminate drone and missile program",
+          "source": "Alabama Reflector",
+          "url": "https://alabamareflector.com/2026/12/28/repub/trump-announces-us-strike-against-cuba-to-eliminate-drone-and-missile-program/",
+          "why_interesting": "When the President orders an early-morning military strike ninety miles off the Gulf Coast, every constitutional question about Article II, the Declare War Clause, and the sixty-day War Powers clock stops being textbook talk and hits home. Folks along the Gulf have a direct stake in what comes next if Havana answers back."
+        },
+        {
+          "headline": "Report: Alabama population growing, dependent on domestic migration",
+          "source": "Alabama Reflector",
+          "url": "https://alabamareflector.com/2026/12/28/report-alabama-population-growing-dependent-on-domestic-migration/",
+          "why_interesting": "New U.S. Census Bureau estimates show Alabama added nearly 20,000 residents between July 2025 and July 2026, a 0.4% gain driven by Americans moving in from other states. That kind of steady inflow means more pressure on Alabama roads, schools, and local tax bases—and more political weight for the state if Montgomery builds for it."
+        },
+        {
+          "headline": "Britt’s National Water Center bill heads to Trump in weather package",
+          "source": "Alabama Political Reporter",
+          "url": "https://www.alreporter.com/2026/12/28/britt-water-research-optimization-act-passes-house",
+          "why_interesting": "Senator Katie Britt’s bill backing the National Water Center is headed to the President’s desk inside a broader federal weather package. Federal water forecasting and flood research anchored in Alabama is the kind of practical federal investment that pays off for farmers, river towns, and working people across the state."
+        }
+      ]
+    },
+    {
+      "member": "George Washington",
+      "card": "8 of Disks · Prudence",
+      "group": "Disks",
+      "primary_source": "Cardinal News (southwest Virginia)",
+      "items": [
+        {
+          "headline": "Then & Now: $40 million remains in state flood recovery program coffers while some victims struggle to rebuild",
+          "source": "Cardinal News (southwest Virginia)",
+          "url": "https://cardinalnews.org/2026/12/28/then-now-40-million-remains-in-state-flood-recovery-program-coffers-while-some-victims-struggle-to-rebuild/",
+          "why_interesting": "Money voted on paper raises no roof until the machinery of disbursement moves it into the hands that need it; forty million still sitting in state coffers while flood-struck Virginians wait to rebuild is the oldest defect of public supply."
+        },
+        {
+          "headline": "Update: Confounding storm system delivers on damaging snowfall for large part of region",
+          "source": "Cardinal News (southwest Virginia)",
+          "url": "https://cardinalnews.org/2026/12/28/confounding-storm-system-delivers-on-significant-snowfall-for-large-part-of-region/",
+          "why_interesting": "A heavy winter storm cutting across Southwest Virginia and the Valley (with widespread power outages reported in Augusta County, Staunton, and Waynesboro) shows again that roads, lines, and winter quarters are never proved until the weather tests them."
+        },
+        {
+          "headline": "ODU economist: The ‘check engine light is flashing’ for the New River Valley",
+          "source": "Cardinal News (southwest Virginia)",
+          "url": "https://cardinalnews.org/2026/12/28/odu-economist-the-check-engine-light-is-flashing-for-the-new-river-valley/",
+          "why_interesting": "A sober balance-sheet warning for the New River Valley deserves attention early: regional decline is seldom dramatic in a single quarter, and prudence means reading the returns while there is still room to adjust."
+        }
+      ]
+    },
+    {
+      "member": "Émilie du Châtelet",
+      "card": "9 of Disks · Gain",
+      "group": "Disks",
+      "primary_source": "L'Alsace",
+      "items": [
+        {
+          "headline": "Finances publiques. Budgets 2027 : le Conseil constitutionnel, saisi onze fois, se prononcera mercredi",
+          "source": "L'Alsace",
+          "url": "https://www.lalsace.fr/politique/2026/12/28/budgets-2027-le-conseil-constitutionnel-saisi-onze-fois-se-prononcera-mercredi",
+          "why_interesting": "France's Constitutional Council has been petitioned eleven times over the 2027 budgets and will rule Wednesday. Eleven separate constitutional challenges to a single finance bill are an unmistakable measure of how sharply the state's arithmetic has collided with its legal boundaries."
+        },
+        {
+          "headline": "Alsace. 15 centimes par kilomètre : les camions bientôt taxés sur les routes régionales",
+          "source": "L'Alsace",
+          "url": "https://www.lalsace.fr/economie/2026/12/28/15-centimes-par-kilometre-les-camions-bientot-taxes-sur-les-routes-d-alsace-agriculteurs-et-transporteurs-en-colere",
+          "why_interesting": "Alsace is preparing to charge heavy trucks 15 centimes per kilometer on regional roads, drawing immediate anger from farmers and hauliers. A regional transit toll turns an abstract fiscal debate into a concrete test of who actually bears the wear on France's frontier roads."
+        },
+        {
+          "headline": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+          "source": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+          "why_interesting": "Erica Klarreich reports the refutation of a flagship computational complexity hypothesis closely tied to P versus NP, overturning core assumptions about how hard computational problems really are. One clean counterexample is worth more than a decade of scholarly consensus: demonstration still outranks fashion."
+        }
+      ]
+    },
+    {
+      "member": "Adam Smith",
+      "card": "10 of Disks · Wealth",
+      "group": "Disks",
+      "primary_source": "The Herald (Glasgow)",
+      "items": [
+        {
+          "headline": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
+          "source": "Marginal Revolution",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html",
+          "why_interesting": "Automating one desk in a long chain of permissions barely moves the clock—California’s mandatory solar software and Austin’s AI zoning pre-checks left total wait times flat because builders still queue at every remaining human gate. Division of labour only enlarges output when the whole process moves in step, not when one clerk is hastened while six other offices hold the file."
+        },
+        {
+          "headline": "After £59m investment, Stornoway Port sets its sights on the next big opportunity",
+          "source": "The Herald (Glasgow)",
+          "url": "https://www.heraldscotland.com/news/26849985.stornoway-port-plans-new-expansion-offshore-wind/",
+          "why_interesting": "Good harbours and water-carriage are among the chief public works that widen the extent of the market for remote districts. Seeing Stornoway turn a £59m port investment into a staging ground for offshore wind shows how durable maritime infrastructure invites trades that could never have reached the Hebrides by road."
+        },
+        {
+          "headline": "VAT blunder leaves Holyrood with a £330,000 hole in its budget",
+          "source": "The Herald (Glasgow)",
+          "url": "https://www.heraldscotland.com/news/26848889.holyrood-vat-blunder-leaves-330-000-budget-shortfall/",
+          "why_interesting": "A first maxim of taxation is that the duty ought to be certain and plain to both payer and collector. When even a parliament’s own clerks stumble over VAT rules to the tune of £330,000, one sees how intricate indirect taxes quietly waste the public revenue they were meant to supply."
+        }
+      ]
+    },
+    {
+      "member": "Artemisia Gentileschi",
+      "card": "Princess of Disks",
+      "group": "Disks",
+      "primary_source": "Il Fatto Quotidiano",
+      "items": [
+        {
+          "headline": "I migliori spettacoli del 2026 sono stati visti da pochissimi spettatori: un bilancio tra teatro e lirica",
+          "source": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/28/i-migliori-spettacoli-del-2026-sono-stati-visti-da-pochissimi-spettatori-un-bilancio-tra-teatro-e-lirica/8614144/",
+          "why_interesting": "Chi lavora d'arte sul serio conosce questa vecchia ferita: le opere migliori passano spesso davanti a pochissimi occhi mentre il chiasso riempie le sale. Un bilancio asciutto di teatro e lirica italiani che mostra quanto sia fragile il mestiere quando committenti e pubblico guardano altrove. — Anyone who works seriously in the arts knows this old wound: the finest works often play to a handful of eyes while noise packs the halls. A sobering year-end tally of Italian theater and opera showing how fragile craft becomes when patrons and audiences look elsewhere."
+        },
+        {
+          "headline": "L’attacco è legittimo? Cosa prevedono la Carta Onu e le norme internazionali",
+          "source": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/28/attacco-usa-cuba-diritto-internazionale-notizie/8614469/",
+          "why_interesting": "A Roma oggi le prime pagine si fermano sull'attacco americano a L'Avana e sul silenzio di palazzo Chigi: mentre i principi discutono ciò che la Carta consente, i cieli si chiudono e il conto cade sui vivi. — Across Italy today every front page stops on the US strike on Havana and Rome's official silence: while princes debate what the UN Charter permits, airspace closes and ordinary people pay the bill."
+        },
+        {
+          "headline": "Death Didn’t Do Lee Krasner and Jackson Pollock Part",
+          "source": "Hyperallergic",
+          "url": "https://hyperallergic.com/death-didnt-do-lee-krasner-and-jackson-pollock-part/",
+          "why_interesting": "So bene che cosa significhi portare in bottega il cognome di un altro pittore famoso e vedersi misurare la mano sempre alla sua ombra: anche da vedova, Lee Krasner ha dovuto difendere la propria opera dal peso del nome del marito. — I know well what it means to carry another famous painter's surname in the studio and have your hand forever measured in his shadow: even as a widow, Lee Krasner had to defend her own canvases from the weight of her husband's name."
+        }
+      ]
+    },
+    {
+      "member": "E. O. Wilson",
+      "card": "Prince of Disks",
+      "group": "Disks",
+      "primary_source": "BirminghamWatch",
+      "items": [
+        {
+          "headline": "Genomic epidemiology of Tomato spotted wilt virus in North Carolina reveals frequent reassortment, limited host adaptation and a rapid segment-specific expansion",
+          "source": "bioRxiv evolutionary biology — latest",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776376v1",
+          "why_interesting": "Posted today, this study examines how a generalist plant pathogen capable of infecting more than 1,000 plant species evolves in the field through frequent genomic reassortment and rapid segment-specific expansion rather than tight host specialization. In agroecosystems linked by insect vectors, broad-host-range generalists behave much like invasive tramp species—hard to predict and harder to contain once established."
+        },
+        {
+          "headline": "BW Recommends | December 27, 2026",
+          "source": "BirminghamWatch",
+          "url": "https://birminghamwatch.org/2026/12/27/bw-recommends-december-27-2026/",
+          "why_interesting": "Two local ecological notes stand out in this week's BirminghamWatch roundup: Pinson's annexation of 300 Alabama Forever Wild Land Trust acres pushes Turkey Creek Nature Preserve past 1,000 contiguous acres—a genuine refuge for Jefferson County's freshwater fauna—while neighbors in Oxmoor Valley press toward a March 8 trial over a large AI data center under construction."
+        },
+        {
+          "headline": "Birmingham to borrow up to $260M for public safety, parks and infrastructure improvements",
+          "source": "BirminghamWatch",
+          "url": "https://birminghamwatch.org/2026/12/22/birmingham-to-borrow-up-to-260m-for-public-safety-parks-and-infrastructure-improvements/",
+          "why_interesting": "How a growing Southern city allocates a $260M bond across parks and urban infrastructure decides whether green corridors and urban tree canopy survive alongside concrete. Even modest investments in connected municipal parkland anchor local pollinators, birds, and the everyday biophilia that keeps citizens invested in nature."
+        }
+      ]
+    },
+    {
+      "member": "Frida Kahlo",
+      "card": "Queen of Disks",
+      "group": "Disks",
+      "primary_source": "La Jornada (Mexico City)",
+      "items": [
+        {
+          "headline": "Polémica por salida de la Colección Gelman a España marcó el ámbito cultural en 2026",
+          "source": "La Jornada (Mexico City)",
+          "url": "https://www.jornada.com.mx/2026/12/28/cultura/a05n1cul",
+          "why_interesting": "The Gelman Collection holds some of the fiercest works Diego and I ever painted—patrimony that belongs where Mexicans can actually stand in front of the panels—so its departure to Spain dominating Mexico's 2026 cultural debate hits right at the bone of who owns our art."
+        },
+        {
+          "headline": "Artista critica la exotización de la identidad mexicana para agradar al ojo extranjero",
+          "source": "La Jornada (Mexico City)",
+          "url": "https://www.jornada.com.mx/2026/12/28/cultura/a04n1cul",
+          "why_interesting": "Almost ninety years after the Paris Surrealists tried to turn Mexican painting into a folkloric souvenir, artists in Mexico City are still fighting the same gringo-and-European appetite for decorative exoticism over real craft and politics."
+        },
+        {
+          "headline": "Pegaremos fichas de búsqueda miles de veces si es necesario: sub Moisés",
+          "source": "La Jornada (Mexico City)",
+          "url": "https://www.jornada.com.mx/2026/12/28/estados/025n1est",
+          "why_interesting": "Subcomandante Moisés insisting they will paste up missing-persons flyers thousands of times if needed cuts straight through year-end speeches to the stubborn, everyday fight for memory and justice in Mexico's streets and communities."
+        }
+      ]
+    },
+    {
+      "member": "Henry Ford",
+      "card": "Knight of Disks",
+      "group": "Disks",
+      "primary_source": "Bridge Michigan",
+      "items": [
+        {
+          "headline": "Michigan prisons push skilled trades training to prepare inmates for work",
+          "source": "Bridge Michigan",
+          "url": "https://bridgemi.com/business-watch/michigan-prisons-push-skilled-trades-training-to-prepare-inmates-for-work/",
+          "why_interesting": "Teaching inmates real shop trades before release beats lecturing them and turning them out broke; we hired plenty of formerly incarcerated men in Detroit because a worker with a skill and a steady paycheck has a real stake in keeping straight. The test is whether outside shops and licensing boards actually let those men onto the floor afterward without turning a second chance into leverage."
+        },
+        {
+          "headline": "Michigan aimed to shave drug costs by limiting GLP-1s. It worked — but only a bit",
+          "source": "Bridge Michigan",
+          "url": "https://bridgemi.com/michigan-health-watch/michigan-aimed-to-shave-drug-costs-by-limiting-glp-1s-it-worked-but-only-a-bit/",
+          "why_interesting": "Rationing one expensive input while leaving unit prices and administrative overhead untouched rarely cuts the total bill by much. In any plant or state budget, trimming around the edges without fixing the underlying cost structure just moves the leak somewhere else."
+        },
+        {
+          "headline": "Trump announces US strike against Cuba to eliminate drone and missile program",
+          "source": "Michigan Advance",
+          "url": "https://michiganadvance.com/2026/12/28/repub/trump-announces-us-strike-against-cuba-to-eliminate-drone-and-missile-program/",
+          "why_interesting": "A direct U.S. strike on Cuba is major breaking news that immediately ripples into Gulf shipping lanes, fuel costs, and industrial supply chains. Military action always reads tidily in an announcement and looks far messier on the ledger once retaliation and logistics bottlenecks set in."
+        }
+      ]
+    }
+  ]
+}
