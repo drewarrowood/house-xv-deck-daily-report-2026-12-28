@@ -82,18 +82,24 @@
         "name": "Rudaw Arabic (رووداو)",
         "url": "https://www.rudawarabia.net/arabic",
         "lang": "Arabic",
-        "access": "Free; sampled articles readable"
+        "access": "Free; sampled articles readable",
+        "language_code": "ar",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.rudawarabia.net%2Farabic"
       },
       "alternates": [
         {
           "name": "Al-Quds (جريدة القدس)",
           "url": "https://alquds.com/ar/",
-          "access": "Homepage readable"
+          "access": "Homepage readable",
+          "language_code": "ar",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Falquds.com%2Far%2F"
         },
         {
           "name": "Addustour (الدستور, Jordan)",
           "url": "https://www.addustour.com/",
-          "access": "Free; sampled articles readable"
+          "access": "Free; sampled articles readable",
+          "language_code": "ar",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.addustour.com%2F"
         }
       ],
       "feed": null,
@@ -112,18 +118,24 @@
         "name": "Beijing News (新京报)",
         "url": "https://www.bjnews.com.cn/",
         "lang": "Chinese",
-        "access": "Free; homepage readable"
+        "access": "Free; homepage readable",
+        "language_code": "zh",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.bjnews.com.cn%2F"
       },
       "alternates": [
         {
           "name": "Jiemian (界面新闻)",
           "url": "https://www.jiemian.com/",
-          "access": "Free"
+          "access": "Free",
+          "language_code": "zh",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.jiemian.com%2F"
         },
         {
           "name": "China News Service (中国新闻网)",
           "url": "https://www.chinanews.com.cn/",
-          "access": "Free"
+          "access": "Free",
+          "language_code": "zh",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.chinanews.com.cn%2F"
         }
       ],
       "feed": null,
@@ -142,7 +154,9 @@
         "name": "People's Daily (人民日报)",
         "url": "https://paper.people.com.cn/",
         "lang": "Chinese",
-        "access": "Free digital edition of 28 Dec 2026 readable"
+        "access": "Free digital edition of 28 Dec 2026 readable",
+        "language_code": "zh",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fpaper.people.com.cn%2F"
       },
       "alternates": [
         {
@@ -167,13 +181,17 @@
         "name": "L'Osservatore Romano",
         "url": "https://www.osservatoreromano.va/it.html",
         "lang": "Italian",
-        "access": "Homepage readable"
+        "access": "Homepage readable",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.osservatoreromano.va%2Fit.html"
       },
       "alternates": [
         {
           "name": "La Stampa (Turin)",
           "url": "https://www.lastampa.it/",
-          "access": "Some articles free, some paid"
+          "access": "Some articles free, some paid",
+          "language_code": "it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lastampa.it%2F"
         }
       ],
       "feed": null,
@@ -192,18 +210,24 @@
         "name": "La Croix",
         "url": "https://www.la-croix.com/",
         "lang": "French",
-        "access": "Some articles free, some paid"
+        "access": "Some articles free, some paid",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.la-croix.com%2F"
       },
       "alternates": [
         {
           "name": "La DH (Brussels)",
           "url": "https://www.dhnet.be/",
-          "access": "Some articles free, some paid"
+          "access": "Some articles free, some paid",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.dhnet.be%2F"
         },
         {
           "name": "La Liberté (Fribourg)",
           "url": "https://www.laliberte.ch/",
-          "access": "Some articles free, some paid"
+          "access": "Some articles free, some paid",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.laliberte.ch%2F"
         }
       ],
       "feed": {
@@ -250,18 +274,24 @@
         "name": "taz (Berlin)",
         "url": "https://taz.de/",
         "lang": "German",
-        "access": "Free to read; sampled articles marked free"
+        "access": "Free to read; sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Ftaz.de%2F"
       },
       "alternates": [
         {
           "name": "Berliner Zeitung",
           "url": "https://www.berliner-zeitung.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.berliner-zeitung.de%2F"
         },
         {
           "name": "watson (Switzerland)",
           "url": "https://www.watson.ch/",
-          "access": "Free; sampled articles readable"
+          "access": "Free; sampled articles readable",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.watson.ch%2F"
         }
       ],
       "feed": {
@@ -283,7 +313,9 @@
         "name": "Der Standard (Vienna)",
         "url": "https://www.derstandard.at/",
         "lang": "German",
-        "access": "Free; some articles Standard+"
+        "access": "Free; some articles Standard+",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.derstandard.at%2F"
       },
       "alternates": [],
       "feed": {
@@ -330,13 +362,17 @@
         "name": "nd.Aktuell (Berlin)",
         "url": "https://www.nd-aktuell.de/",
         "lang": "German",
-        "access": "Sampled articles readable"
+        "access": "Sampled articles readable",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.nd-aktuell.de%2F"
       },
       "alternates": [
         {
           "name": "Kreiszeitung (Syke)",
           "url": "https://www.kreiszeitung.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.kreiszeitung.de%2F"
         }
       ],
       "feed": {
@@ -358,13 +394,17 @@
         "name": "Wiener Zeitung",
         "url": "https://www.wienerzeitung.at/",
         "lang": "German",
-        "access": "Free; homepage and articles readable"
+        "access": "Free; homepage and articles readable",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.wienerzeitung.at%2F"
       },
       "alternates": [
         {
           "name": "Kleine Zeitung (Graz)",
           "url": "https://www.kleinezeitung.at/",
-          "access": "Some articles free, some paid"
+          "access": "Some articles free, some paid",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.kleinezeitung.at%2F"
         }
       ],
       "feed": {
@@ -386,13 +426,17 @@
         "name": "Freie Presse (Chemnitz)",
         "url": "https://www.freiepresse.de/",
         "lang": "German",
-        "access": "Some articles free, some paid"
+        "access": "Some articles free, some paid",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.freiepresse.de%2F"
       },
       "alternates": [
         {
           "name": "Thüringische Landeszeitung (Weimar)",
           "url": "https://www.tlz.de/",
-          "access": "Some articles free, some paid"
+          "access": "Some articles free, some paid",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tlz.de%2F"
         }
       ],
       "feed": {
@@ -414,13 +458,17 @@
         "name": "Stuttgarter Zeitung",
         "url": "https://www.stuttgarter-zeitung.de/",
         "lang": "German",
-        "access": "Some articles free, some paid"
+        "access": "Some articles free, some paid",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.stuttgarter-zeitung.de%2F"
       },
       "alternates": [
         {
           "name": "Waldeckische Landeszeitung",
           "url": "https://www.wlz-online.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.wlz-online.de%2F"
         }
       ],
       "feed": {
@@ -467,13 +515,17 @@
         "name": "Berliner Morgenpost",
         "url": "https://www.morgenpost.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.morgenpost.de%2F"
       },
       "alternates": [
         {
           "name": "nordbayern.de (Nürnberger Nachrichten)",
           "url": "https://www.nordbayern.de/",
-          "access": "Sampled articles readable"
+          "access": "Sampled articles readable",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.nordbayern.de%2F"
         }
       ],
       "feed": {
@@ -523,13 +575,17 @@
         "name": "Badische Zeitung (Freiburg)",
         "url": "https://www.badische-zeitung.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.badische-zeitung.de%2F"
       },
       "alternates": [
         {
           "name": "Allgäuer Zeitung",
           "url": "https://www.allgaeuer-zeitung.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.allgaeuer-zeitung.de%2F"
         }
       ],
       "feed": {
@@ -551,13 +607,17 @@
         "name": "Münchner Merkur",
         "url": "https://www.merkur.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.merkur.de%2F"
       },
       "alternates": [
         {
           "name": "Gießener Allgemeine",
           "url": "https://www.giessener-allgemeine.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.giessener-allgemeine.de%2F"
         }
       ],
       "feed": null,
@@ -576,13 +636,17 @@
         "name": "Der Tagesspiegel (Berlin)",
         "url": "https://www.tagesspiegel.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tagesspiegel.de%2F"
       },
       "alternates": [
         {
           "name": "Hamburger Morgenpost",
           "url": "https://www.mopo.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.mopo.de%2F"
         }
       ],
       "feed": {
@@ -610,7 +674,9 @@
         {
           "name": "in.gr",
           "url": "https://www.in.gr/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "el",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.in.gr%2F"
         }
       ],
       "feed": {
@@ -632,13 +698,17 @@
         "name": "Asharq Al-Awsat (الشرق الأوسط)",
         "url": "https://aawsat.com/",
         "lang": "Arabic",
-        "access": "Free; sampled articles readable"
+        "access": "Free; sampled articles readable",
+        "language_code": "ar",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Faawsat.com%2F"
       },
       "alternates": [
         {
           "name": "Al Bayan (البيان, Dubai)",
           "url": "https://www.albayan.ae/",
-          "access": "Free; sampled articles readable"
+          "access": "Free; sampled articles readable",
+          "language_code": "ar",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.albayan.ae%2F"
         }
       ],
       "feed": null,
@@ -657,13 +727,17 @@
         "name": "Meduza",
         "url": "https://meduza.io/",
         "lang": "Russian",
-        "access": "Free; sampled articles readable"
+        "access": "Free; sampled articles readable",
+        "language_code": "ru",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fmeduza.io%2F"
       },
       "alternates": [
         {
           "name": "Moskovsky Komsomolets",
           "url": "https://www.mk.ru/",
-          "access": "Free; sampled articles readable"
+          "access": "Free; sampled articles readable",
+          "language_code": "ru",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.mk.ru%2F"
         }
       ],
       "feed": null,
@@ -682,13 +756,17 @@
         "name": "WAZ (Essen)",
         "url": "https://www.waz.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.waz.de%2F"
       },
       "alternates": [
         {
           "name": "Westdeutsche Zeitung (Wuppertal)",
           "url": "https://www.wz.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.wz.de%2F"
         }
       ],
       "feed": {
@@ -710,13 +788,17 @@
         "name": "Kölner Stadt-Anzeiger",
         "url": "https://www.ksta.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ksta.de%2F"
       },
       "alternates": [
         {
           "name": "IKZ (Iserlohn / westphalia)",
           "url": "https://www.ikz-online.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ikz-online.de%2F"
         }
       ],
       "feed": {
@@ -738,13 +820,17 @@
         "name": "Il Post",
         "url": "https://www.ilpost.it/",
         "lang": "Italian",
-        "access": "Free daily; sampled articles marked free"
+        "access": "Free daily; sampled articles marked free",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilpost.it%2F"
       },
       "alternates": [
         {
           "name": "ANSA",
           "url": "https://www.ansa.it/",
-          "access": "Free news agency"
+          "access": "Free news agency",
+          "language_code": "it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ansa.it%2F"
         }
       ],
       "feed": null,
@@ -843,13 +929,17 @@
         "name": "Frankfurter Rundschau",
         "url": "https://www.fr.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.fr.de%2F"
       },
       "alternates": [
         {
           "name": "Trierischer Volksfreund",
           "url": "https://www.volksfreund.de/",
-          "access": "Some articles free, some paid"
+          "access": "Some articles free, some paid",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.volksfreund.de%2F"
         }
       ],
       "feed": {
@@ -871,13 +961,17 @@
         "name": "20 Minutes (France)",
         "url": "https://www.20minutes.fr/",
         "lang": "French",
-        "access": "Free; sampled articles readable"
+        "access": "Free; sampled articles readable",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.20minutes.fr%2F"
       },
       "alternates": [
         {
           "name": "Lyon Capitale",
           "url": "https://www.lyoncapitale.fr/",
-          "access": "Free local news"
+          "access": "Free local news",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lyoncapitale.fr%2F"
         }
       ],
       "feed": null,
@@ -929,18 +1023,24 @@
         "name": "Aftonbladet",
         "url": "https://www.aftonbladet.se/",
         "lang": "Swedish",
-        "access": "Homepage readable; some Plus articles paid"
+        "access": "Homepage readable; some Plus articles paid",
+        "language_code": "sv",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.aftonbladet.se%2F"
       },
       "alternates": [
         {
           "name": "Expressen",
           "url": "https://www.expressen.se/",
-          "access": "Homepage readable"
+          "access": "Homepage readable",
+          "language_code": "sv",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.expressen.se%2F"
         },
         {
           "name": "Dagens Nyheter",
           "url": "https://www.dn.se/",
-          "access": "Homepage readable; some articles subscriber-only"
+          "access": "Homepage readable; some articles subscriber-only",
+          "language_code": "sv",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.dn.se%2F"
         }
       ],
       "feed": null,
@@ -984,13 +1084,17 @@
         "name": "Frankfurter Neue Presse",
         "url": "https://www.fnp.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.fnp.de%2F"
       },
       "alternates": [
         {
           "name": "HNA (Kassel)",
           "url": "https://www.hna.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.hna.de%2F"
         }
       ],
       "feed": null,
@@ -1009,13 +1113,17 @@
         "name": "To Vima (Το Βήμα)",
         "url": "https://www.tovima.gr/",
         "lang": "Greek",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "el",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tovima.gr%2F"
       },
       "alternates": [
         {
           "name": "Naftemporiki",
           "url": "https://www.naftemporiki.gr/",
-          "access": "Sampled articles readable"
+          "access": "Sampled articles readable",
+          "language_code": "el",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.naftemporiki.gr%2F"
         }
       ],
       "feed": {
@@ -1062,18 +1170,24 @@
         "name": "Mainichi Shimbun (毎日新聞)",
         "url": "https://mainichi.jp/",
         "lang": "Japanese",
-        "access": "Homepage and headlines readable; some articles subscriber-only"
+        "access": "Homepage and headlines readable; some articles subscriber-only",
+        "language_code": "ja",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fmainichi.jp%2F"
       },
       "alternates": [
         {
           "name": "47NEWS (joint site of Japanese local papers)",
           "url": "https://www.47news.jp/",
-          "access": "Free; sampled article readable"
+          "access": "Free; sampled article readable",
+          "language_code": "ja",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.47news.jp%2F"
         },
         {
           "name": "The Asahi Shimbun (朝日新聞)",
           "url": "https://www.asahi.com/",
-          "access": "Homepage readable; some articles subscriber-only"
+          "access": "Homepage readable; some articles subscriber-only",
+          "language_code": "ja",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.asahi.com%2F"
         }
       ],
       "feed": null,
@@ -1092,13 +1206,17 @@
         "name": "Guangming Daily (光明日报 / 光明网)",
         "url": "https://www.gmw.cn/",
         "lang": "Chinese",
-        "access": "Free; homepage readable"
+        "access": "Free; homepage readable",
+        "language_code": "zh",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.gmw.cn%2F"
       },
       "alternates": [
         {
           "name": "Southern Weekly (南方周末)",
           "url": "https://www.infzm.com/",
-          "access": "Homepage readable"
+          "access": "Homepage readable",
+          "language_code": "zh",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.infzm.com%2F"
         }
       ],
       "feed": null,
@@ -1117,13 +1235,17 @@
         "name": "AT5 (Amsterdam)",
         "url": "https://www.at5.nl/",
         "lang": "Dutch",
-        "access": "Free Amsterdam local news; sampled articles readable"
+        "access": "Free Amsterdam local news; sampled articles readable",
+        "language_code": "nl",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.at5.nl%2F"
       },
       "alternates": [
         {
           "name": "Het Parool (Amsterdam)",
           "url": "https://www.parool.nl/",
-          "access": "Homepage not opened this session: curl 403 and a consent wall; named as the Amsterdam alternate"
+          "access": "Homepage not opened this session: curl 403 and a consent wall; named as the Amsterdam alternate",
+          "language_code": "nl",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.parool.nl%2F"
         }
       ],
       "feed": null,
@@ -1142,13 +1264,17 @@
         "name": "La Provence (Marseille)",
         "url": "https://www.laprovence.com/",
         "lang": "French",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.laprovence.com%2F"
       },
       "alternates": [
         {
           "name": "Midi Libre (Montpellier)",
           "url": "https://www.midilibre.fr/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.midilibre.fr%2F"
         }
       ],
       "feed": null,
@@ -1220,13 +1346,17 @@
         "name": "Berliner Kurier",
         "url": "https://www.berliner-kurier.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.berliner-kurier.de%2F"
       },
       "alternates": [
         {
           "name": "Westfalenpost",
           "url": "https://www.wp.de/",
-          "access": "Some articles free"
+          "access": "Some articles free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.wp.de%2F"
         }
       ],
       "feed": null,
@@ -1245,13 +1375,17 @@
         "name": "Le Figaro",
         "url": "https://www.lefigaro.fr/",
         "lang": "French",
-        "access": "Some articles free; sampled articles marked free"
+        "access": "Some articles free; sampled articles marked free",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lefigaro.fr%2F"
       },
       "alternates": [
         {
           "name": "Noovo Info (Québec)",
           "url": "https://www.noovo.info/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.noovo.info%2F"
         }
       ],
       "feed": null,
@@ -1295,13 +1429,17 @@
         "name": "Efimerida ton Syntakton (Η Εφημερίδα των Συντακτών)",
         "url": "https://www.efsyn.gr/",
         "lang": "Greek",
-        "access": "Sampled articles readable"
+        "access": "Sampled articles readable",
+        "language_code": "el",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.efsyn.gr%2F"
       },
       "alternates": [
         {
           "name": "Ta Nea (Τα Νέα)",
           "url": "https://www.tanea.gr/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "el",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.tanea.gr%2F"
         }
       ],
       "feed": null,
@@ -1320,13 +1458,17 @@
         "name": "Mitteldeutsche Zeitung (Halle)",
         "url": "https://www.mz.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.mz.de%2F"
       },
       "alternates": [
         {
           "name": "Ostthüringer Zeitung (Gera)",
           "url": "https://www.otz.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.otz.de%2F"
         }
       ],
       "feed": null,
@@ -1345,13 +1487,17 @@
         "name": "Le Progrès (Lyon)",
         "url": "https://www.leprogres.fr/",
         "lang": "French",
-        "access": "Some articles free, some paid"
+        "access": "Some articles free, some paid",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.leprogres.fr%2F"
       },
       "alternates": [
         {
           "name": "La Dépêche du Midi (Toulouse)",
           "url": "https://www.ladepeche.fr/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ladepeche.fr%2F"
         }
       ],
       "feed": {
@@ -1373,13 +1519,17 @@
         "name": "Nederlands Dagblad",
         "url": "https://www.nd.nl/",
         "lang": "Dutch",
-        "access": "Homepage readable; many articles subscriber-only"
+        "access": "Homepage readable; many articles subscriber-only",
+        "language_code": "nl",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.nd.nl%2F"
       },
       "alternates": [
         {
           "name": "Reformatorisch Dagblad",
           "url": "https://www.rd.nl/",
-          "access": "Homepage readable; many articles subscriber-only"
+          "access": "Homepage readable; many articles subscriber-only",
+          "language_code": "nl",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.rd.nl%2F"
         }
       ],
       "feed": null,
@@ -1417,13 +1567,17 @@
         "name": "Il Messaggero (Rome)",
         "url": "https://www.ilmessaggero.it/",
         "lang": "Italian",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilmessaggero.it%2F"
       },
       "alternates": [
         {
           "name": "Open",
           "url": "https://www.open.online/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "it",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.open.online%2F"
         }
       ],
       "feed": null,
@@ -1442,13 +1596,17 @@
         "name": "Sud Ouest (Bordeaux)",
         "url": "https://www.sudouest.fr/",
         "lang": "French",
-        "access": "Some articles free, some paid"
+        "access": "Some articles free, some paid",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.sudouest.fr%2F"
       },
       "alternates": [
         {
           "name": "L'Est Républicain",
           "url": "https://www.estrepublicain.fr/",
-          "access": "Some articles free, some paid"
+          "access": "Some articles free, some paid",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.estrepublicain.fr%2F"
         }
       ],
       "feed": null,
@@ -1542,13 +1700,17 @@
         "name": "Schwäbische Zeitung",
         "url": "https://www.schwaebische.de/",
         "lang": "German",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.schwaebische.de%2F"
       },
       "alternates": [
         {
           "name": "Thüringer Allgemeine (Erfurt)",
           "url": "https://www.thueringer-allgemeine.de/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.thueringer-allgemeine.de%2F"
         }
       ],
       "feed": {
@@ -1570,13 +1732,17 @@
         "name": "WELT",
         "url": "https://www.welt.de/",
         "lang": "German",
-        "access": "Some articles free; sampled regional articles marked free"
+        "access": "Some articles free; sampled regional articles marked free",
+        "language_code": "de",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.welt.de%2F"
       },
       "alternates": [
         {
           "name": "Rheinische Post (Düsseldorf)",
           "url": "https://rp-online.de/",
-          "access": "Some articles free, some paid"
+          "access": "Some articles free, some paid",
+          "language_code": "de",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Frp-online.de%2F"
         }
       ],
       "feed": {
@@ -1598,13 +1764,17 @@
         "name": "Le Courrier (Geneva)",
         "url": "https://lecourrier.ch/",
         "lang": "French",
-        "access": "Sampled articles readable"
+        "access": "Sampled articles readable",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Flecourrier.ch%2F"
       },
       "alternates": [
         {
           "name": "Le Devoir (Montréal)",
           "url": "https://www.ledevoir.com/",
-          "access": "Homepage readable; some articles subscriber"
+          "access": "Homepage readable; some articles subscriber",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ledevoir.com%2F"
         }
       ],
       "feed": {
@@ -1626,13 +1796,17 @@
         "name": "L'Humanité",
         "url": "https://www.humanite.fr/",
         "lang": "French",
-        "access": "Homepage readable"
+        "access": "Homepage readable",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.humanite.fr%2F"
       },
       "alternates": [
         {
           "name": "La Presse (Montréal)",
           "url": "https://www.lapresse.ca/",
-          "access": "Free; homepage readable"
+          "access": "Free; homepage readable",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lapresse.ca%2F"
         }
       ],
       "feed": null,
@@ -1651,7 +1825,9 @@
         "name": "Proto Thema (Πρώτο Θέμα)",
         "url": "https://www.protothema.gr/",
         "lang": "Greek",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "el",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.protothema.gr%2F"
       },
       "alternates": [],
       "feed": {
@@ -1745,18 +1921,24 @@
         "name": "Rzeczpospolita",
         "url": "https://www.rp.pl/",
         "lang": "Polish",
-        "access": "Some articles free, some paid"
+        "access": "Some articles free, some paid",
+        "language_code": "pl",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.rp.pl%2F"
       },
       "alternates": [
         {
           "name": "OKO.press",
           "url": "https://oko.press/",
-          "access": "Free; homepage readable"
+          "access": "Free; homepage readable",
+          "language_code": "pl",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Foko.press%2F"
         },
         {
           "name": "Dziennik.pl",
           "url": "https://www.dziennik.pl/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "pl",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.dziennik.pl%2F"
         }
       ],
       "feed": {
@@ -1905,13 +2087,17 @@
         "name": "L'Alsace",
         "url": "https://www.lalsace.fr/",
         "lang": "French",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "fr",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lalsace.fr%2F"
       },
       "alternates": [
         {
           "name": "L'Express",
           "url": "https://www.lexpress.fr/",
-          "access": "Sampled articles readable"
+          "access": "Sampled articles readable",
+          "language_code": "fr",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.lexpress.fr%2F"
         }
       ],
       "feed": {
@@ -1961,7 +2147,9 @@
         "name": "Il Fatto Quotidiano",
         "url": "https://www.ilfattoquotidiano.it/",
         "lang": "Italian",
-        "access": "Sampled articles marked free"
+        "access": "Sampled articles marked free",
+        "language_code": "it",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.ilfattoquotidiano.it%2F"
       },
       "alternates": [],
       "feed": null,
@@ -2002,18 +2190,24 @@
         "name": "La Jornada (Mexico City)",
         "url": "https://www.jornada.com.mx/",
         "lang": "Spanish",
-        "access": "Free; homepage readable"
+        "access": "Free; homepage readable",
+        "language_code": "es",
+        "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.jornada.com.mx%2F"
       },
       "alternates": [
         {
           "name": "La Crónica de Hoy (Mexico City)",
           "url": "https://www.cronica.com.mx/",
-          "access": "Sampled articles marked free"
+          "access": "Sampled articles marked free",
+          "language_code": "es",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.cronica.com.mx%2F"
         },
         {
           "name": "Milenio",
           "url": "https://www.milenio.com/",
-          "access": "Homepage readable"
+          "access": "Homepage readable",
+          "language_code": "es",
+          "translate_url": "https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fwww.milenio.com%2F"
         }
       ],
       "feed": null,
@@ -2053,5 +2247,7 @@
       },
       "why": "Michigan state news for the Michigan manufacturer."
     }
-  ]
+  ],
+  "non_english_sources": 97,
+  "source_links_total": 270
 }
